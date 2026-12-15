@@ -131,7 +131,8 @@ Chaque expérience est optimisée aux petits oignons, surtout les plus lourdes (
 
 Les textes doivent sonner comme Alexandre qui parle, pas comme une IA ou une plaquette commerciale.
 
-- Simple et direct, à la première personne, tutoiement en français. Phrases courtes, mots de tous les jours.
+- Simple et direct, à la première personne. Phrases courtes, mots de tous les jours.
+- Ton neutre envers le visiteur : jamais de "tu" ni de "vous" en français, ni de "you" en anglais. Tourner les phrases autrement ("ce PC", "le navigateur", "la RAM", tournures impersonnelles).
 - Chaque langue s'écrit naturellement dans cette langue : pas de français qui sent la traduction de l'anglais, et inversement.
 - À éviter : formules marketing ("plongez dans", "découvrez", "au-delà de"), deux-points à répétition, énumérations de trois par réflexe, une blague par phrase, superlatifs, listes à puces partout.
 - Le ton d'Alexandre, à imiter : décontracté et autodérision, avec des petites touches comme "(enfin)", "... hum..." ou "parce qu'il en faut bien un peu". Exemples écrits par lui : "Des petits projets qui me passent par la tête. Certains peuvent servir à quelque chose, et d'autres sont... hum... présents." / "Des jeux (enfin) optimisés." / "Des outils qui peuvent servir ou pas."

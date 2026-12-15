@@ -1,7 +1,7 @@
 export default {
   title: {
-    en: "How many qubits can your PC simulate?",
-    fr: "Combien de qubits ton PC peut simuler ?",
+    en: "How many qubits can this PC simulate?",
+    fr: "Combien de qubits ce PC peut simuler ?",
   },
   tagline: {
     en: "Spoiler: not that many.",
