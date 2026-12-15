@@ -53,14 +53,6 @@ export const SKILLS = [
 // Pour ajouter une capture : déposer l'image dans public/projects/ et renseigner "image", ex. "/projects/raytracer.webp".
 export const PROJECTS = [
   {
-    id: "kiwanis",
-    image: "/projects/kiwanis.webp",
-    group: "pro",
-    title: "Mon Kiwanis",
-    techs: ["TypeScript", "React Native (Expo)", "PHP", "SQL"],
-    proprietary: true,
-  },
-  {
     id: "pulsar",
     image: "/projects/pulsar.webp",
     group: "pro",
