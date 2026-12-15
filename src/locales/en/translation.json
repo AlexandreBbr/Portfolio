@@ -68,8 +68,8 @@
     "about": {
         "title": "About",
         "p1": "I'm Alexandre, I studied at Epitech. What I enjoy most is understanding how things work underneath. I wrote the interpreter for a scripting language in Rust, a raytracer in C++ and a networked multiplayer game.",
-        "p2": "Right now I'm teaching myself quantum computing. The lab is where everything I feel like trying ends up.",
-        "contact": "The easiest way to reach me is LinkedIn.",
+        "p2": "Right now I'm teaching myself quantum computing. The lab is where everything I feel like trying ends up (even the slightly weird ideas).",
+        "contact": "The easiest way to reach me is LinkedIn. Otherwise my code is on GitHub.",
         "stack": {
             "languages": "Languages",
             "web": "Web",
@@ -82,14 +82,14 @@
     "lab": {
         "kicker": "Experiments",
         "title": "The lab",
-        "subtitle": "Small projects made to try out ideas. Everything runs in your browser.",
+        "subtitle": "Small projects that pop into my head. Everything runs in your browser, nothing to install.",
         "filter": "Filter by category",
-        "empty": "Nothing here yet, it's coming.",
+        "empty": "Nothing here yet... it's coming.",
         "techs": "Technologies",
         "back": "Back to the lab",
         "source": "Source code",
         "loading": "Loading the experiment...",
-        "error": "Something broke. Reload the page to try again.",
+        "error": "Oops, it crashed. Reload the page to try again.",
         "categories": {
             "all": "All",
             "games": "Games",
@@ -102,24 +102,24 @@
     },
     "notFound": {
         "title": "Page not found",
-        "text": "This page doesn't exist.",
+        "text": "This page doesn't exist... or it got lost in the lab.",
         "home": "Back to home",
         "lab": "Visit the lab"
     },
     "home": {
         "lab": {
             "title": "The lab",
-            "subtitle": "Small projects built in an evening or a weekend, each with its own stack. Some are useful, some not really.",
+            "subtitle": "Small projects that pop into my head. Some might be useful, and others are... um... there.",
             "soon": "soon",
             "count_one": "{{count}} experiment",
             "count_other": "{{count}} experiments",
             "categories": {
-                "games": "Games, from small arcade stuff to a racing game.",
-                "tools": "Tools, like working out how many qubits your PC can simulate.",
-                "art": "Generative art, and something to paint with.",
-                "quantum": "Quantum computing you can actually play with.",
-                "ai": "Experiments with AI.",
-                "misc": "Everything else."
+                "games": "Games, (finally) optimized.",
+                "tools": "Tools that may or may not be useful.",
+                "art": "Something to make beautiful things with.",
+                "quantum": "Qubits, lots of qubits (well, as many as your PC can handle).",
+                "ai": "AI, because you kind of have to these days.",
+                "misc": "Everything that doesn't fit anywhere else."
             }
         }
     }
