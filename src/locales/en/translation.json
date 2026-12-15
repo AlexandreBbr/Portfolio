@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Alexandre B. · Software developer"
+        "title": "Alexandre B. · Developer & software engineer"
     },
     "a11y": {
         "skip": "Skip to content",
@@ -10,7 +10,7 @@
         "home": "Back to home"
     },
     "hero": {
-        "kicker": "Alexandre B. · developer",
+        "kicker": "Alexandre B. · developer & software engineer",
         "titleStart": "I write software,",
         "titleHighlight": "and some fairly useless experiments.",
         "subtitle": "I studied at Epitech. You'll find my school and quantum projects here, plus a lab where I try out whatever idea I have at the moment.",
