@@ -8,8 +8,13 @@
     scroll-padding-top: 5rem;
   }
 
+  ::selection {
+    background: theme("colors.accent.300");
+    color: theme("colors.gray.950");
+  }
+
   :focus-visible {
-    outline: 2px solid theme("colors.indigo.400");
+    outline: 2px solid theme("colors.accent.300");
     outline-offset: 3px;
     border-radius: 0.375rem;
   }
@@ -18,5 +23,23 @@
     html {
       scroll-behavior: auto;
     }
+  }
+}
+
+@layer components {
+  .lab-grid {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at top, black 30%, transparent 75%);
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-accent-300 text-gray-950 font-semibold hover:bg-accent-200 transition-colors;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-gray-700 text-gray-200 font-medium hover:border-accent-300 hover:text-accent-200 transition-colors;
   }
 }

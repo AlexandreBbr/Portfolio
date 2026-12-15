@@ -29,7 +29,6 @@ i18n
 
 const syncHtmlLang = (lng) => {
   document.documentElement.lang = i18n.resolvedLanguage || lng;
-  document.title = i18n.t("meta.title");
 };
 syncHtmlLang(i18n.language);
 i18n.on("languageChanged", syncHtmlLang);

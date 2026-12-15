@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Alexandre B. · Développeur logiciel et web"
+        "title": "Alexandre B. · Développeur logiciel"
     },
     "a11y": {
         "skip": "Aller au contenu",
@@ -10,152 +10,117 @@
         "home": "Retour à l'accueil"
     },
     "hero": {
-        "title": "Du code bas niveau aux applications en production.",
-        "subtitle": "Applications web et mobiles, sécurité et administration de serveurs, avec des bases solides en C, C++ et Rust.",
-        "projectsBtn": "Voir mes projets",
-        "contactBtn": "Me contacter",
-        "kicker": "Développeur logiciel et web"
+        "kicker": "Alexandre B. · développeur",
+        "titleStart": "Je fais du logiciel,",
+        "titleHighlight": "et des expériences un peu inutiles.",
+        "subtitle": "J'ai été formé à Epitech. Ici il y a mes projets d'école et de quantique, et un lab où je teste tout ce qui me passe par la tête.",
+        "labBtn": "Aller au lab",
+        "projectsBtn": "Voir les projets",
+        "terminalCommand": "./run --random-idea",
+        "terminalOutput": "> on verra bien"
     },
     "projects": {
         "title": "Projets",
-        "showMore": "Détails",
-        "showLess": "Masquer les détails",
+        "showMore": "Plus de détails",
+        "showLess": "Moins",
         "pulsar": {
-            "short": "Neutron, le langage de script du moteur de jeu Pulsar : j'en ai conçu toute la chaîne, du lexer à l'interpréteur, en Rust.",
-            "full": "Pulsar est le moteur de jeu développé pour notre projet de fin d'études à Epitech. J'étais responsable de Neutron, son langage de script, écrit en Rust : analyse lexicale, parseur et arbre syntaxique, analyse sémantique avec typage statique, gestion des portées et table des symboles, puis interpréteur. Chaque étape de la chaîne est couverte par des tests unitaires et d'intégration.",
-            "highlights": [
-                "Lexer, parseur et arbre syntaxique (AST)",
-                "Analyse sémantique : typage statique, portées, table des symboles",
-                "Interpréteur du langage",
-                "Tests unitaires et d'intégration à chaque étape"
-            ],
-            "imageCaption": "Extrait d'un programme Neutron"
+            "short": "Le langage de script de Pulsar, le moteur de jeu de notre projet de fin d'études. Je l'ai écrit en Rust, du lexer jusqu'à l'interpréteur.",
+            "full": "Pulsar, c'est le moteur de jeu qu'on a développé pour notre projet de fin d'études à Epitech. Je me suis occupé de Neutron, son langage de script. J'ai tout écrit en Rust : le lexer, le parseur, l'analyse sémantique avec le typage statique et les portées, et l'interpréteur. Chaque étape a ses tests.",
+            "imageCaption": "Un bout de code Neutron"
         },
-        "subtitle": "Des projets d'école et des projets personnels en informatique quantique.",
+        "subtitle": "Des projets d'école, et des projets perso autour du quantique.",
         "private": "Dépôt privé",
-        "code": "Code source",
+        "code": "Code",
         "proprietary": "Code propriétaire",
         "qsim": {
-            "short": "Simulateur de circuits quantiques écrit de zéro en Python, vérifié contre Qiskit et aussi rapide que qiskit-aer à 1,3x près.",
-            "full": "qsim simule des circuits quantiques avec deux moteurs : un vecteur d'état, où les portes s'appliquent sans jamais construire de matrice géante, et une matrice densité qui modélise le bruit (dépolarisation, amortissement, relaxation T1/T2, erreurs de lecture). Les noyaux de calcul compilés avec Numba mettent l'état à jour sur place, en parallèle, et restent à 1,2-1,3x de qiskit-aer, le simulateur C++ de référence. Le projet lit et écrit l'OpenQASM 2 et gère la mesure en cours de circuit. 108 tests comparent chaque moteur à Qiskit sur des circuits aléatoires.",
-            "highlights": [
-                "Moteurs vecteur d'état et matrice densité avec modèles de bruit",
-                "Noyaux Numba parallèles, à 1,2-1,3x de qiskit-aer",
-                "Parseur et exporteur OpenQASM 2, mesure en cours de circuit",
-                "108 tests de validation croisée avec Qiskit, CI"
-            ],
-            "imageCaption": "Temps de simulation face à Qiskit"
+            "short": "Un simulateur de circuits quantiques écrit de zéro en Python. Il donne les mêmes résultats que Qiskit, presque aussi vite.",
+            "full": "qsim a deux modes : un vecteur d'état classique, et une matrice densité pour simuler le bruit (dépolarisation, relaxation T1/T2, erreurs de lecture...). Le gros du calcul est compilé avec Numba et tourne en parallèle, ce qui le met à 1,2-1,3x du temps de qiskit-aer, un simulateur écrit en C++. Il lit et écrit de l'OpenQASM 2, gère les mesures en cours de circuit, et 108 tests le comparent à Qiskit sur des circuits aléatoires.",
+            "imageCaption": "Temps de simulation comparé à Qiskit"
         },
         "qalgo": {
-            "short": "Benchmark d'algorithmes quantiques classiques sur des modèles de bruit de trois processeurs IBM : que reste-t-il du résultat idéal ?",
-            "full": "Ce projet exécute Deutsch-Jozsa, Bernstein-Vazirani, Grover, l'estimation de phase et la préparation d'états GHZ à des tailles croissantes, sur un simulateur idéal puis avec le bruit, les portes natives et la connectivité de trois processeurs IBM (Sherbrooke, Torino, Fez). Il mesure l'écart avec le résultat idéal et montre que la fidélité dépend surtout du nombre de portes à deux qubits après compilation, avec une erreur effective par porte estimée pour chaque processeur. Un script permet de lancer la même suite sur du vrai matériel IBM.",
-            "highlights": [
-                "5 algorithmes sur 3 processeurs IBM simulés",
-                "Fidélité modélisée selon le nombre de portes à deux qubits",
-                "Impact des réglages du transpileur et du placement sur la puce",
-                "Résultats et graphiques documentés dans le README"
-            ],
+            "short": "Des algorithmes quantiques classiques lancés sur des modèles de bruit de vrais processeurs IBM, pour voir ce qu'il reste du bon résultat.",
+            "full": "J'ai fait tourner Deutsch-Jozsa, Bernstein-Vazirani, Grover, l'estimation de phase et des états GHZ à plusieurs tailles, d'abord sans bruit, puis avec le bruit et les contraintes de trois processeurs IBM (Sherbrooke, Torino et Fez). Au final, ce qui compte le plus pour la précision, c'est le nombre de portes à deux qubits après compilation. Le même code peut aussi tourner sur du vrai matériel IBM.",
             "imageCaption": "Fidélité selon le nombre de portes à deux qubits"
         },
         "groups": {
-            "pro": "Projets scolaires",
-            "perso": "Projets quantiques"
+            "pro": "Projets d'école",
+            "perso": "Quantique"
         },
         "zappy": {
-            "short": "Jeu en réseau où des équipes d'IA s'affrontent sur une carte torique. J'ai développé le client IA et la liaison réseau de l'interface graphique.",
-            "full": "Zappy réunit trois programmes : un serveur en C, une interface graphique 3D en C++ et des clients IA autonomes. Les IA collectent des ressources et accomplissent des rituels pour monter en niveau ; la première équipe à faire atteindre le niveau 8 à six joueurs gagne. Dans l'équipe de quatre, j'ai écrit le client IA en Python (protocole, stratégie, coordination de l'équipe par messages) et la partie réseau de l'interface graphique.",
-            "highlights": [
-                "Ma part : client IA autonome en Python",
-                "Coordination des joueurs par messages pour les rituels",
-                "Partie réseau de l'interface graphique",
-                "Projet en équipe de quatre"
-            ],
-            "imageCaption": "Extrait du client IA"
+            "short": "Un jeu en réseau où des équipes d'IA s'affrontent. J'ai écrit le client IA et la partie réseau de l'interface.",
+            "full": "Zappy, c'est trois programmes : un serveur en C, une interface 3D en C++ et des clients IA. Les IA ramassent des ressources et font des rituels pour monter de niveau, et la première équipe qui amène six joueurs au niveau 8 gagne. On était quatre. J'ai fait le client IA en Python, avec la stratégie et la coordination entre joueurs par messages, et la partie réseau de l'interface graphique.",
+            "imageCaption": "Un bout du client IA"
         },
         "raytracer": {
-            "short": "Moteur de rendu par lancer de rayons en C++. Commencé à trois à Epitech, où j'ai écrit le parseur de scènes et la fabrique d'objets, puis terminé seul.",
-            "full": "Le raytracer génère une image à partir d'un fichier de scène (libconfig++) : sphères, plans, cylindres et cônes, translations et rotations, lumières ambiante, directionnelle et ponctuelle, ombrage de Phong, ombres portées et réflexions. Le rendu est réparti sur tous les cœurs du processeur et lissé par suréchantillonnage. Le projet a été commencé en équipe de trois en 2023 (j'y ai écrit le parseur de scènes et la fabrique d'objets), puis je l'ai repris et terminé seul.",
-            "highlights": [
-                "Parseur de scènes et fabrique d'objets",
-                "Sphères, plans, cylindres, cônes, transformations",
-                "Ombrage de Phong, ombres et réflexions",
-                "Rendu multithreadé avec antialiasing"
-            ],
-            "imageCaption": "Rendu de la scène de démo"
+            "short": "Un moteur de rendu par lancer de rayons en C++. Commencé à trois à Epitech, puis fini tout seul.",
+            "full": "Le raytracer prend un fichier de scène et en sort une image. Il gère les sphères, plans, cylindres et cônes, plusieurs types de lumières, l'ombrage de Phong, les ombres et les reflets. Le rendu utilise tous les cœurs du processeur, avec de l'antialiasing. Au départ on était trois et j'avais fait le parseur de scènes et la création des objets. Ensuite je l'ai repris et terminé seul.",
+            "imageCaption": "La scène de démo"
         }
     },
-    "contact": {
-        "title": "Contact",
-        "text": "Un poste, une mission ? Écrivez-moi sur LinkedIn ou jetez un œil à mon code sur GitHub."
-    },
     "navbar": {
-        "hero": "Accueil",
+        "lab": "Lab",
         "projects": "Projets",
-        "contact": "Contact",
-        "about": "À propos",
-        "skills": "Compétences",
-        "experience": "Expérience"
+        "about": "À propos"
     },
     "footer": {
         "text": "Tous droits réservés."
     },
     "about": {
         "title": "À propos",
-        "p1": "Développeur formé à Epitech, je travaille aussi bien sur des applications web et mobiles que sur du code bas niveau. J'ai conçu et publié une application mobile en production, sécurisé un parc de plusieurs centaines de sites et migré des hébergements complets entre serveurs.",
-        "p2": "Côté projets, j'ai écrit l'interpréteur d'un langage de script en Rust et je me forme en autodidacte à l'informatique quantique. J'aime comprendre ce qui se passe sous le capot et livrer un code propre et testé.",
-        "cv": "Télécharger mon CV"
+        "p1": "Je m'appelle Alexandre, j'ai été formé à Epitech. Ce qui me plaît le plus, c'est comprendre comment les choses marchent en dessous. J'ai écrit l'interpréteur d'un langage de script en Rust, un raytracer en C++ et un jeu multijoueur en réseau.",
+        "p2": "En ce moment j'apprends l'informatique quantique tout seul. Le lab, c'est là que je mets tout ce que j'ai envie de tester.",
+        "contact": "Pour me contacter, le plus simple c'est LinkedIn.",
+        "stack": {
+            "languages": "Langages",
+            "web": "Web",
+            "quantum": "Quantique"
+        }
     },
-    "skills": {
-        "title": "Compétences",
-        "languages": "Langages",
-        "systems": "Bas niveau et outils",
-        "items": {
-            "sockets": "Programmation réseau",
-            "multithreading": "Multithreading",
-            "patterns": "Patrons de conception",
-            "rest": "API REST",
-            "compilers": "Compilation et interprétation",
-            "ai": "Outils de développement IA",
-            "noise": "Modèles de bruit"
-        },
-        "web": "Web et mobile",
-        "data": "Données et serveurs",
-        "quantum": "Informatique quantique"
+    "common": {
+        "loading": "Chargement..."
     },
-    "experience": {
-        "title": "Expérience",
-        "subtitle": "Ce que j'ai mis en pratique en entreprise.",
-        "fullstack": {
-            "title": "Développement full stack",
-            "items": [
-                "Conception et publication d'une application mobile et web (TypeScript, Expo)",
-                "Sites WordPress livrés de la maquette à la mise en ligne",
-                "CMS sur mesure en PHP et bases de données SQL",
-                "Intégration d'assistants IA dans la production : capacité de l'équipe multipliée par trois"
-            ]
-        },
-        "security": {
-            "title": "Sécurité web",
-            "items": [
-                "Audit d'un parc de plus de 300 sites WordPress répartis sur plusieurs serveurs",
-                "Correction de la quasi-totalité des vulnérabilités relevées",
-                "Réponse à une intrusion : point d'entrée identifié, sites nettoyés, faille corrigée sur tout le parc"
-            ]
-        },
-        "servers": {
-            "title": "Administration de serveurs",
-            "items": [
-                "Migration de comptes d'hébergement vers de nouveaux serveurs (WHM, cPanel)",
-                "Transfert des fichiers, bases de données, DNS, courriels et certificats"
-            ]
-        },
-        "management": {
-            "title": "Gestion de projet",
-            "items": [
-                "Rédaction de cahiers des charges et suivi de projets",
-                "Liaison entre clients et développeurs",
-                "Coordination d'une équipe de six personnes en méthode agile"
-            ]
+    "lab": {
+        "kicker": "Expériences",
+        "title": "Le lab",
+        "subtitle": "Des petits projets faits pour tester des idées. Tout tourne dans ton navigateur.",
+        "filter": "Filtrer par catégorie",
+        "empty": "Rien ici pour l'instant, ça arrive.",
+        "techs": "Technologies",
+        "back": "Retour au lab",
+        "source": "Code source",
+        "loading": "Chargement de l'expérience...",
+        "error": "Quelque chose a planté. Recharge la page pour réessayer.",
+        "categories": {
+            "all": "Tout",
+            "games": "Jeux",
+            "tools": "Outils",
+            "art": "Art",
+            "quantum": "Quantique",
+            "ai": "IA",
+            "misc": "Divers"
+        }
+    },
+    "notFound": {
+        "title": "Page introuvable",
+        "text": "Cette page n'existe pas.",
+        "home": "Retour à l'accueil",
+        "lab": "Visiter le lab"
+    },
+    "home": {
+        "lab": {
+            "title": "Le lab",
+            "subtitle": "Des petits projets faits en une soirée ou un week-end, chacun avec sa techno. Certains servent à quelque chose, d'autres pas vraiment.",
+            "soon": "bientôt",
+            "count_one": "{{count}} expérience",
+            "count_other": "{{count}} expériences",
+            "categories": {
+                "games": "Des jeux, du petit truc d'arcade au jeu de course.",
+                "tools": "Des outils, comme calculer combien de qubits ton PC peut simuler.",
+                "art": "De l'art génératif, et de quoi peindre.",
+                "quantum": "De l'informatique quantique qu'on peut manipuler.",
+                "ai": "Des expériences avec de l'IA.",
+                "misc": "Le reste."
+            }
         }
     }
 }

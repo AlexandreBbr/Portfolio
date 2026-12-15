@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Alexandre B. · Software and Web Developer"
+        "title": "Alexandre B. · Software developer"
     },
     "a11y": {
         "skip": "Skip to content",
@@ -10,152 +10,117 @@
         "home": "Back to home"
     },
     "hero": {
-        "title": "From low-level code to apps in production.",
-        "subtitle": "Web and mobile apps, security and server administration, built on solid foundations in C, C++ and Rust.",
-        "projectsBtn": "See my projects",
-        "contactBtn": "Contact me",
-        "kicker": "Software and web developer"
+        "kicker": "Alexandre B. · developer",
+        "titleStart": "I write software,",
+        "titleHighlight": "and some fairly useless experiments.",
+        "subtitle": "I studied at Epitech. You'll find my school and quantum projects here, plus a lab where I try out whatever idea I have at the moment.",
+        "labBtn": "Go to the lab",
+        "projectsBtn": "See the projects",
+        "terminalCommand": "./run --random-idea",
+        "terminalOutput": "> let's see what happens"
     },
     "projects": {
         "title": "Projects",
-        "showMore": "Details",
-        "showLess": "Hide details",
+        "showMore": "More details",
+        "showLess": "Less",
         "pulsar": {
-            "short": "Neutron, the scripting language of the Pulsar game engine: I built its whole pipeline, from lexer to interpreter, in Rust.",
-            "full": "Pulsar is the game engine built for our Epitech final-year project. I was in charge of Neutron, its scripting language, written in Rust: lexical analysis, parser and syntax tree, semantic analysis with static typing, scopes and symbol table, then the interpreter. Every stage of the pipeline is covered by unit and integration tests.",
-            "highlights": [
-                "Lexer, parser and abstract syntax tree (AST)",
-                "Semantic analysis: static typing, scopes, symbol table",
-                "Language interpreter",
-                "Unit and integration tests at every stage"
-            ],
-            "imageCaption": "Excerpt of a Neutron program"
+            "short": "The scripting language of Pulsar, the game engine from our final-year project. I wrote it in Rust, from the lexer to the interpreter.",
+            "full": "Pulsar is the game engine we built for our final-year project at Epitech. I was in charge of Neutron, its scripting language. I wrote all of it in Rust: the lexer, the parser, semantic analysis with static typing and scopes, and the interpreter. Every stage has its own tests.",
+            "imageCaption": "A bit of Neutron code"
         },
-        "subtitle": "School projects and personal quantum computing projects.",
-        "private": "Private repository",
-        "code": "Source code",
+        "subtitle": "School projects, and personal projects around quantum computing.",
+        "private": "Private repo",
+        "code": "Code",
         "proprietary": "Proprietary code",
         "qsim": {
-            "short": "Quantum circuit simulator written from scratch in Python, checked against Qiskit and within 1.3x of qiskit-aer.",
-            "full": "qsim simulates quantum circuits with two backends: a state vector, where gates are applied without ever building a huge matrix, and a density matrix that models noise (depolarizing, damping, T1/T2 relaxation, readout errors). The Numba kernels update the state in place, in parallel, and stay within 1.2-1.3x of qiskit-aer, the reference C++ simulator. It reads and writes OpenQASM 2 and supports mid-circuit measurement. 108 tests compare every backend to Qiskit on random circuits.",
-            "highlights": [
-                "State-vector and density-matrix backends with noise models",
-                "Parallel Numba kernels, within 1.2-1.3x of qiskit-aer",
-                "OpenQASM 2 parser and exporter, mid-circuit measurement",
-                "108 cross-validation tests against Qiskit, CI"
-            ],
-            "imageCaption": "Simulation time against Qiskit"
+            "short": "A quantum circuit simulator written from scratch in Python. It matches Qiskit's results and is almost as fast.",
+            "full": "qsim has two modes: a regular state vector, and a density matrix to simulate noise (depolarizing, T1/T2 relaxation, readout errors...). The heavy lifting is compiled with Numba and runs in parallel, which puts it within 1.2-1.3x of qiskit-aer, a simulator written in C++. It reads and writes OpenQASM 2, supports mid-circuit measurement, and 108 tests compare it against Qiskit on random circuits.",
+            "imageCaption": "Simulation time compared to Qiskit"
         },
         "qalgo": {
-            "short": "Benchmark of textbook quantum algorithms on noise models of three IBM processors: what is left of the ideal result?",
-            "full": "This project runs Deutsch-Jozsa, Bernstein-Vazirani, Grover, phase estimation and GHZ state preparation at increasing sizes, on an ideal simulator and then with the noise, native gates and connectivity of three IBM processors (Sherbrooke, Torino, Fez). It measures the drift from the ideal output and shows that fidelity depends mostly on the number of two-qubit gates after compilation, with an effective error per gate fitted for each processor. A script runs the same suite on real IBM hardware.",
-            "highlights": [
-                "5 algorithms on 3 simulated IBM processors",
-                "Fidelity modeled from the two-qubit gate count",
-                "Impact of transpiler settings and qubit placement",
-                "Results and plots documented in the README"
-            ],
-            "imageCaption": "Fidelity by two-qubit gate count"
+            "short": "Textbook quantum algorithms run on noise models of real IBM processors, to see how much of the right answer survives.",
+            "full": "I ran Deutsch-Jozsa, Bernstein-Vazirani, Grover, phase estimation and GHZ states at several sizes, first without noise, then with the noise and constraints of three IBM processors (Sherbrooke, Torino and Fez). In the end, what matters most for accuracy is the number of two-qubit gates after compilation. The same code can also run on real IBM hardware.",
+            "imageCaption": "Fidelity vs number of two-qubit gates"
         },
         "groups": {
             "pro": "School projects",
-            "perso": "Quantum projects"
+            "perso": "Quantum"
         },
         "zappy": {
-            "short": "Networked game where AI teams compete on a toroidal map. I built the AI client and the network side of the graphical interface.",
-            "full": "Zappy is made of three programs: a server in C, a 3D graphical interface in C++ and autonomous AI clients. The AIs gather resources and perform rituals to level up; the first team to get six players to level 8 wins. In the team of four, I wrote the Python AI client (protocol, strategy, team coordination through messages) and the network side of the graphical interface.",
-            "highlights": [
-                "My part: autonomous AI client in Python",
-                "Player coordination through messages for the rituals",
-                "Network side of the graphical interface",
-                "Team project of four"
-            ],
-            "imageCaption": "Excerpt of the AI client"
+            "short": "A network game where teams of AIs compete. I wrote the AI client and the networking side of the GUI.",
+            "full": "Zappy is three programs: a server in C, a 3D interface in C++ and AI clients. The AIs gather resources and perform rituals to level up, and the first team to get six players to level 8 wins. There were four of us. I wrote the AI client in Python, including the strategy and the coordination between players through messages, plus the networking part of the GUI.",
+            "imageCaption": "Part of the AI client"
         },
         "raytracer": {
-            "short": "Ray tracing renderer in C++. Started by a team of three at Epitech, where I wrote the scene parser and object factory, then finished on my own.",
-            "full": "The raytracer renders an image from a scene file (libconfig++): spheres, planes, cylinders and cones, translations and rotations, ambient, directional and point lights, Phong shading, shadows and reflections. Rendering is spread across every CPU core and smoothed with supersampling. The project was started by a team of three in 2023 (I wrote the scene parser and object factory), then I picked it up and finished it on my own.",
-            "highlights": [
-                "Scene parser and object factory",
-                "Spheres, planes, cylinders, cones, transformations",
-                "Phong shading, shadows and reflections",
-                "Multithreaded rendering with antialiasing"
-            ],
-            "imageCaption": "Render of the demo scene"
+            "short": "A ray tracing renderer in C++. Started as a team of three at Epitech, then finished on my own.",
+            "full": "The raytracer takes a scene file and turns it into an image. It handles spheres, planes, cylinders and cones, several kinds of lights, Phong shading, shadows and reflections. Rendering uses every CPU core, with antialiasing. We started as three and I did the scene parser and object creation. Later I picked it back up and finished it alone.",
+            "imageCaption": "The demo scene"
         }
     },
-    "contact": {
-        "title": "Contact",
-        "text": "A position, a contract? Reach out on LinkedIn or take a look at my code on GitHub."
-    },
     "navbar": {
-        "hero": "Home",
+        "lab": "Lab",
         "projects": "Projects",
-        "contact": "Contact",
-        "about": "About",
-        "skills": "Skills",
-        "experience": "Experience"
+        "about": "About"
     },
     "footer": {
         "text": "All rights reserved."
     },
     "about": {
         "title": "About",
-        "p1": "Trained at Epitech, I work on web and mobile apps as much as on low-level code. I designed and shipped a mobile app used in production, secured a fleet of several hundred websites and migrated entire hosting accounts between servers.",
-        "p2": "On the project side, I wrote the interpreter of a scripting language in Rust, and I am teaching myself quantum computing. I like understanding what happens under the hood and shipping clean, tested code.",
-        "cv": "Download my resume"
+        "p1": "I'm Alexandre, I studied at Epitech. What I enjoy most is understanding how things work underneath. I wrote the interpreter for a scripting language in Rust, a raytracer in C++ and a networked multiplayer game.",
+        "p2": "Right now I'm teaching myself quantum computing. The lab is where everything I feel like trying ends up.",
+        "contact": "The easiest way to reach me is LinkedIn.",
+        "stack": {
+            "languages": "Languages",
+            "web": "Web",
+            "quantum": "Quantum"
+        }
     },
-    "skills": {
-        "title": "Skills",
-        "languages": "Languages",
-        "systems": "Low level and tools",
-        "items": {
-            "sockets": "Network programming",
-            "multithreading": "Multithreading",
-            "patterns": "Design patterns",
-            "rest": "REST APIs",
-            "compilers": "Compilers and interpreters",
-            "ai": "AI-assisted dev tools",
-            "noise": "Noise models"
-        },
-        "web": "Web and mobile",
-        "data": "Data and servers",
-        "quantum": "Quantum computing"
+    "common": {
+        "loading": "Loading..."
     },
-    "experience": {
-        "title": "Experience",
-        "subtitle": "What I have put into practice on the job.",
-        "fullstack": {
-            "title": "Full stack development",
-            "items": [
-                "Designed and shipped a mobile and web app (TypeScript, Expo)",
-                "WordPress websites delivered from mockup to launch",
-                "Custom PHP CMS and SQL databases",
-                "Brought AI assistants into the production pipeline: team capacity tripled"
-            ]
-        },
-        "security": {
-            "title": "Web security",
-            "items": [
-                "Audit of 300+ WordPress sites spread across several servers",
-                "Fixed nearly all of the vulnerabilities found",
-                "Intrusion response: entry point found, sites cleaned, flaw fixed across the fleet"
-            ]
-        },
-        "servers": {
-            "title": "Server administration",
-            "items": [
-                "Migrated hosting accounts to new servers (WHM, cPanel)",
-                "Moved files, databases, DNS, email and certificates"
-            ]
-        },
-        "management": {
-            "title": "Project management",
-            "items": [
-                "Wrote specifications and followed projects through",
-                "Liaison between clients and developers",
-                "Coordinated a team of six using agile methods"
-            ]
+    "lab": {
+        "kicker": "Experiments",
+        "title": "The lab",
+        "subtitle": "Small projects made to try out ideas. Everything runs in your browser.",
+        "filter": "Filter by category",
+        "empty": "Nothing here yet, it's coming.",
+        "techs": "Technologies",
+        "back": "Back to the lab",
+        "source": "Source code",
+        "loading": "Loading the experiment...",
+        "error": "Something broke. Reload the page to try again.",
+        "categories": {
+            "all": "All",
+            "games": "Games",
+            "tools": "Tools",
+            "art": "Art",
+            "quantum": "Quantum",
+            "ai": "AI",
+            "misc": "Misc"
+        }
+    },
+    "notFound": {
+        "title": "Page not found",
+        "text": "This page doesn't exist.",
+        "home": "Back to home",
+        "lab": "Visit the lab"
+    },
+    "home": {
+        "lab": {
+            "title": "The lab",
+            "subtitle": "Small projects built in an evening or a weekend, each with its own stack. Some are useful, some not really.",
+            "soon": "soon",
+            "count_one": "{{count}} experiment",
+            "count_other": "{{count}} experiments",
+            "categories": {
+                "games": "Games, from small arcade stuff to a racing game.",
+                "tools": "Tools, like working out how many qubits your PC can simulate.",
+                "art": "Generative art, and something to paint with.",
+                "quantum": "Quantum computing you can actually play with.",
+                "ai": "Experiments with AI.",
+                "misc": "Everything else."
+            }
         }
     }
 }

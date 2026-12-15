@@ -12,7 +12,7 @@ export default function ProjectCard({ proj, delay }) {
 
   return (
     <m.article
-      className="flex flex-col bg-gray-900/80 rounded-xl shadow-md border border-gray-800 overflow-hidden hover:border-indigo-500/60 transition-colors"
+      className="flex flex-col bg-gray-900/60 rounded-2xl border border-gray-800 overflow-hidden hover:border-accent-400/60 transition-colors"
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
@@ -35,7 +35,7 @@ export default function ProjectCard({ proj, delay }) {
 
       <div className="flex flex-col flex-1 p-6">
         <div className="flex items-center gap-3 flex-wrap">
-          <h4 className="text-xl font-bold text-indigo-400">{proj.title}</h4>
+          <h4 className="text-xl font-bold text-accent-300">{proj.title}</h4>
           {proj.wip && (
             <span className="px-2 py-0.5 text-xs rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/40">
               {t("projects.wip")}
@@ -49,7 +49,7 @@ export default function ProjectCard({ proj, delay }) {
           <ul className="mt-4 space-y-1.5 text-sm text-gray-400">
             {highlights.map((h) => (
               <li key={h} className="flex gap-2">
-                <span className="text-indigo-400" aria-hidden="true">▸</span>
+                <span className="text-accent-300" aria-hidden="true">▸</span>
                 <span>{h}</span>
               </li>
             ))}
@@ -60,7 +60,7 @@ export default function ProjectCard({ proj, delay }) {
           {proj.techs.map((tech) => (
             <li
               key={tech}
-              className="flex items-center gap-2 px-3 py-1 text-xs rounded-full bg-indigo-600/20 text-indigo-200 border border-indigo-500/60"
+              className="flex items-center gap-2 px-3 py-1 text-xs rounded-full bg-gray-800/80 text-gray-200 border border-gray-700"
             >
               <TechIcon name={tech} />
               {tech}
@@ -92,7 +92,7 @@ export default function ProjectCard({ proj, delay }) {
               href={proj.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-sm text-indigo-300 hover:text-white transition"
+              className="inline-flex items-center gap-2 text-sm text-accent-200 hover:text-white transition"
             >
               <Github className="w-4 h-4" aria-hidden="true" />
               {t("projects.code")}

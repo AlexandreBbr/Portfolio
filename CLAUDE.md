@@ -25,7 +25,7 @@ Dossier d'une expérience :
 ```
 labs/<slug>/
   README.md     résumé pour Claude (40 lignes max, à jour)
-  meta.js       fiche : titre fr/en, catégorie, technos, vignette, statut, "ce que ça montre"
+  meta.js       fiche : titre et accroche fr/en, catégorie, technos, vignette, statut
   index.jsx     point d'entrée chargé à la demande
   locales/      fr.json et en.json propres à l'expérience
   assets/       images, sons, modèles de l'expérience
@@ -37,6 +37,27 @@ labs/<slug>/
 - Une expérience n'importe jamais le code d'une autre. Le code partagé va dans `src/lab-kit/` seulement s'il sert à au moins deux expériences.
 - Catégories : `games`, `tools`, `art`, `quantum`, `ai`, `misc`. En ajouter une se décide avec l'utilisateur.
 - Statuts : `draft` (caché en prod), `live`, `archived`.
+- Nouvelle expérience : copier `labs/_template/`. Les dossiers qui commencent par `_` sont ignorés par le Lab.
+
+### Architecture mixte : dans ce dépôt ou dans un dépôt à part
+
+Par défaut, une expérience vit dans `labs/<slug>/` de ce dépôt. Elle part dans son propre dépôt si au moins un de ces points est vrai :
+
+- chaîne de build native lourde (Rust ou C++ compilés, build de plus de quelques minutes) ;
+- assets qui dépasseraient le budget de 5 Mo par expérience ;
+- gros projet qui mérite d'exister seul sur GitHub (vitrine pour les recruteurs) ;
+- besoin d'un backend ou d'un hébergement propre.
+
+**La décision se prend avec l'utilisateur au début de chaque projet** : Claude propose l'option et la raison, l'utilisateur tranche. Un projet peut migrer vers un dépôt à part plus tard s'il grossit.
+
+Projet dans un dépôt à part :
+
+- Dépôt public `AlexandreBbr/lab-<slug>`, avec son propre projet Vercel et, si besoin, un build par GitHub Actions (le `.wasm` n'est alors plus commité).
+- Son `CLAUDE.md` reprend les règles de ce fichier qui s'appliquent à une expérience (budgets, optimisation, langues, qualité, tokens, git, style).
+- Il reste une fiche dans ce dépôt : `labs/<slug>/` avec seulement `meta.js` (champ `external: { url: "/x/<slug>/", repo }`) et un `README.md` qui pointe vers le dépôt.
+- Il est servi sur le même domaine via une rewrite dans `vercel.json` : `/x/<slug>/:path*` vers son déploiement Vercel, placée avant la rewrite générale vers `index.html`.
+- La page `/lab/<slug>` l'affiche dans une iframe, avec la même barre de navigation et le même bouton retour. L'expérience lit la langue dans `?lang=en|fr` et fonctionne sous le chemin `/x/<slug>/`.
+- La prise en charge de `external` dans `src/lab/registry.js` et `LabExperiment.jsx` se code au premier projet externe.
 
 ## 3. Langages et technos
 
@@ -44,7 +65,7 @@ labs/<slug>/
 - Rust : WebAssembly via `wasm-pack`, sortie optimisée (`wasm-opt -Oz`).
 - C++ : WebAssembly via Emscripten (`-O3`, ou `-Oz` si la taille prime).
 - Python : Pyodide, chargé seulement à l'ouverture de l'expérience, jamais dans la coquille.
-- Vercel ne compile ni Rust ni C++ : le `.wasm` compilé est commité dans `labs/<slug>/wasm/` avec ses sources dans `native/`, et le README indique la commande pour le recompiler.
+- Dans ce dépôt, Vercel ne compile ni Rust ni C++ : le `.wasm` compilé est commité dans `labs/<slug>/wasm/` avec ses sources dans `native/`, et le README indique la commande pour le recompiler.
 - Toute nouvelle dépendance npm se justifie en une ligne dans le README de l'expérience. Préférer une petite lib ciblée à un framework.
 
 ## 4. Budgets (stockage et performance)
@@ -106,12 +127,29 @@ Chaque expérience est optimisée aux petits oignons, surtout les plus lourdes (
 - L'anglais est la langue par défaut partout : au premier chargement, en `fallbackLng`, dans `<html lang>` et les balises meta de `index.html`. Le français s'affiche seulement si le visiteur le choisit, et ce choix est mémorisé.
 - Une clé ajoutée dans une langue est ajoutée dans l'autre dans le même commit.
 
+### Ton des textes
+
+Les textes doivent sonner comme Alexandre qui parle, pas comme une IA ou une plaquette commerciale.
+
+- Simple et direct, à la première personne, tutoiement en français. Phrases courtes, mots de tous les jours.
+- Chaque langue s'écrit naturellement dans cette langue : pas de français qui sent la traduction de l'anglais, et inversement.
+- À éviter : formules marketing ("plongez dans", "découvrez", "au-delà de"), deux-points à répétition, énumérations de trois par réflexe, une blague par phrase, parenthèses ironiques, superlatifs, listes à puces partout.
+- Pas de texte qui s'adresse aux recruteurs ou qui explique ce que le projet "démontre" : le projet parle de lui-même.
+- L'humour est permis mais léger, une touche par bloc au plus.
+- Avant de valider un texte : est-ce qu'une vraie personne l'écrirait comme ça ? Sinon, le réécrire plus simplement.
+
 ## 8. Qualité minimale de chaque expérience
 
 - Fonctionne au clavier, respecte `prefers-reduced-motion`.
 - Sur mobile : fonctionne, ou affiche un message clair qui explique pourquoi pas.
 - Un bouton retour vers le Lab et un lien vers le code source.
 - Si l'expérience lit des infos de l'appareil (RAM, GPU...), rien ne quitte le navigateur.
+
+**Identité visuelle libre** : chaque expérience peut avoir son propre style (typo, fond, couleurs, ambiance), sans suivre celui du site. Seul le cadre autour reste celui du site : barre de navigation, bouton retour et titre.
+
+- Le style d'une expérience ne fuit jamais hors d'elle : classes Tailwind, CSS Modules, ou CSS sous une classe racine propre à l'expérience. Pas de règle globale sur `body`, `html` ou des balises nues.
+- Une police spécifique est auto-hébergée dans `assets/`, en WOFF2, avec un sous-ensemble de caractères (latin) et `font-display: swap`. Elle compte dans le budget de l'expérience et ne se charge qu'avec elle.
+- Contraste lisible et focus clavier visible, quel que soit le style.
 
 ## 9. Économie de tokens (règles pour Claude)
 

@@ -1,0 +1,86 @@
+{
+    "detecting": "Analyse de ton matériel...",
+    "intro": "Pour simuler un ordinateur quantique sur un PC classique, il faut garder tout l'état en mémoire, et chaque qubit en plus double la place nécessaire. Du coup, ça monte vite.",
+    "disclaimer": "Le calcul part du principe que le simulateur peut utiliser 75 % de ta RAM. Le navigateur ne donne pas toujours la vraie valeur, donc corrige-la si besoin.",
+    "specs": {
+        "title": "Ta config",
+        "threads": "Threads CPU",
+        "ramReported": "RAM détectée",
+        "ramCapped": "{{value}} Go ou plus",
+        "gpu": "GPU",
+        "unknown": "Inconnu",
+        "privacy": "Tout est calculé dans ton navigateur, rien n'est envoyé.",
+        "ramInput": "Ta RAM",
+        "vramInput": "VRAM",
+        "none": "Aucune",
+        "precision": "Précision",
+        "single": "Simple",
+        "double": "Double",
+        "method": "Méthode",
+        "stateVector": "Vecteur d'état",
+        "densityMatrix": "Matrice densité"
+    },
+    "result": {
+        "kicker": "Ton PC peut simuler",
+        "qubits_one": "qubit",
+        "qubits_other": "qubits",
+        "vram_one": "{{count}} rien qu'avec la VRAM",
+        "vram_other": "{{count}} rien qu'avec la VRAM",
+        "staircase": "Mémoire nécessaire",
+        "nextQubit": "Pour un qubit de plus, il te faudrait environ {{bytes}} de RAM (tu en as {{ram}})."
+    },
+    "verdicts": [
+        {
+            "title": "Pas grand-chose",
+            "text": "Assez pour jouer avec quelques portes quantiques. Pour le reste, c'est un peu juste."
+        },
+        {
+            "title": "Niveau TP",
+            "text": "Tu peux faire tourner les algos qu'on voit en cours, Grover, Deutsch-Jozsa, ce genre de choses. Pas beaucoup plus."
+        },
+        {
+            "title": "Pas mal",
+            "text": "C'est le niveau d'un bon PC. Les circuits commencent à être lents, mais ils restent trop petits pour servir à quelque chose."
+        },
+        {
+            "title": "Belle machine",
+            "text": "Au-dessus de 30, chaque qubit coûte cher en RAM. Tu vas surtout attendre longtemps des résultats qu'une vraie puce donne en quelques microsecondes."
+        },
+        {
+            "title": "Niveau serveur",
+            "text": "Là on parle de machines de datacenter. Ta facture d'électricité va le sentir."
+        },
+        {
+            "title": "Sérieux ?",
+            "text": "Soit tu bosses dans un labo de recherche, soit il y a un zéro de trop dans ta RAM."
+        }
+    ],
+    "facts": {
+        "title": "Concrètement, ça donne quoi ?",
+        "labels": {
+            "grover": "Grover",
+            "shor": "Shor",
+            "supercomputer": "Supercalculateurs",
+            "willow": "Google Willow",
+            "condor": "IBM Condor"
+        },
+        "grover": "Avec Grover, tu peux chercher dans {{items}} éléments en {{iterations}} itérations. Sauf que chaque itération parcourt tout l'état, donc une boucle classique ira bien plus vite.",
+        "shor": "Avec Shor, tu peux factoriser des nombres jusqu'à {{max}}. Pour casser une clé RSA-2048, il faudrait 4 099 qubits parfaits.",
+        "supercomputer": "Les plus grosses simulations sur supercalculateur tournent autour de {{reference}} qubits. Il t'en manque {{gap}}, soit {{factor}} fois plus de mémoire.",
+        "beyondSupercomputer": "Tu dépasses les simulations sur supercalculateur (environ {{reference}} qubits). Vérifie quand même ta RAM.",
+        "willow": "La puce Willow de Google a {{qubits}} qubits. Pour la simuler, il faudrait {{bytes}}, environ {{times}} fois toutes les données stockées dans le monde.",
+        "condor": "IBM Condor a {{qubits}} qubits. Le nombre d'amplitudes à stocker pour le simuler a {{digits}} chiffres. Pour comparer, il y a environ 10⁸⁰ atomes dans l'univers observable."
+    },
+    "benchmark": {
+        "title": "Tester pour de vrai",
+        "text": "Ton navigateur crée un vrai état quantique et applique une porte de Hadamard sur chaque qubit, de 10 jusqu'à {{max}} qubits. Ça s'arrête tout seul quand ça devient trop long.",
+        "start": "Lancer",
+        "again": "Relancer",
+        "stop": "Arrêter",
+        "running": "En cours...",
+        "oom": "Le navigateur n'a pas voulu allouer plus de mémoire, c'est ta limite dans cet onglet.",
+        "error": "Le test a planté, ton navigateur ne supporte peut-être pas les Web Workers.",
+        "result": "Ton navigateur a simulé {{qubits}} qubits. Appliquer une porte sur chaque qubit a pris {{ms}} ms, alors qu'une vraie puce met environ {{gateNs}} nanosecondes par porte.",
+        "incorrect": "Le résultat final a l'air faux, sûrement un souci de précision."
+    }
+}
