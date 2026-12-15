@@ -65,27 +65,55 @@ labs/<slug>/
 - Tout le code d'une expérience est chargé à la demande (`React.lazy` / import dynamique) : ouvrir le portfolio ne télécharge aucune expérience.
 - Les boucles de rendu se mettent en pause quand l'onglet est caché ou quand on quitte la page.
 
-## 5. Serveur et IA
+## 5. Optimisation et fluidité
+
+Chaque expérience est optimisée aux petits oignons, surtout les plus lourdes (3D, simulation, IA). La fluidité passe avant la qualité visuelle, mais on cherche le juste milieu : on ne dégrade que ce qui coûte vraiment.
+
+**Config de référence** : PC portable d'environ 5 ans avec GPU intégré (Intel UHD), 8 Go de RAM, et un smartphone milieu de gamme. Cible 60 fps, plancher 30 fps stables sur cette config. Une expérience qui n'y arrive pas n'est pas `live`.
+
+**Qualité adaptative (obligatoire pour la 3D et le temps réel)**
+- Presets `low` / `medium` / `high` choisis automatiquement au démarrage (GPU, cœurs, mémoire, mobile ou non).
+- Ajustement dynamique pendant l'exécution selon le temps de frame : baisse de la résolution de rendu d'abord, puis des effets.
+- Le visiteur peut toujours forcer un preset dans un menu de réglages.
+
+**Techniques par défaut**
+- `devicePixelRatio` plafonné (1 en `low`, 1.5 max sinon).
+- Instancing, LOD, frustum culling, atlas de textures, peu de draw calls.
+- Textures compressées (KTX2 / Basis), modèles compressés (Draco / Meshopt).
+- Ombres, post-processing et particules réglables, coupés en `low`.
+- Aucune allocation dans la boucle de rendu (pools d'objets, buffers réutilisés) pour éviter les pauses du ramasse-miettes.
+- Calcul lourd hors du thread principal : Web Worker, WebAssembly, ou compute shader.
+- Chargement progressif avec écran de progression ; l'expérience démarre avant que tout soit chargé quand c'est possible.
+
+**Mesurer avant et après**
+- Un mode `?debug` affiche fps, temps de frame et draw calls.
+- On profile avant d'optimiser, et on note les résultats (fps par preset et par config testée) dans le README de l'expérience.
+
+**Quand demander à l'utilisateur**
+- Une optimisation sans perte visible se fait directement.
+- Dès qu'un gain de performance coûte quelque chose de visible ou de ressenti (qualité, gameplay, précision d'un calcul) et que le bon choix n'est pas évident, on s'arrête et on demande, en donnant les options avec leurs chiffres : fps gagnés, ce qu'on perd, sur quelle config.
+
+## 6. Serveur et IA
 
 - Le site est statique par défaut. Une fonction dans `api/` seulement si l'expérience ne peut vraiment pas tourner dans le navigateur.
 - Aucune clé d'API côté client. Les clés vivent dans les variables d'environnement Vercel et ne sont lues que dans `api/`.
 - Toute fonction qui appelle une IA payante a une limite de requêtes par visiteur et une taille max de requête.
 - Pas de base de données sans accord explicite de l'utilisateur.
 
-## 6. Langues
+## 7. Langues
 
 - Tout texte visible est toujours écrit en anglais ET en français, sans exception (coquille, expériences, fiches `meta.js`, messages d'erreur, balises meta SEO).
 - L'anglais est la langue par défaut partout : au premier chargement, en `fallbackLng`, dans `<html lang>` et les balises meta de `index.html`. Le français s'affiche seulement si le visiteur le choisit, et ce choix est mémorisé.
 - Une clé ajoutée dans une langue est ajoutée dans l'autre dans le même commit.
 
-## 7. Qualité minimale de chaque expérience
+## 8. Qualité minimale de chaque expérience
 
 - Fonctionne au clavier, respecte `prefers-reduced-motion`.
 - Sur mobile : fonctionne, ou affiche un message clair qui explique pourquoi pas.
 - Un bouton retour vers le Lab et un lien vers le code source.
 - Si l'expérience lit des infos de l'appareil (RAM, GPU...), rien ne quitte le navigateur.
 
-## 8. Économie de tokens (règles pour Claude)
+## 9. Économie de tokens (règles pour Claude)
 
 - Pour travailler sur une expérience, lire d'abord son `README.md`, puis uniquement les fichiers de son dossier.
 - Ne jamais lire `node_modules/`, `dist/`, `package-lock.json`, les `.wasm`, les images, ni les sorties de build.
@@ -95,7 +123,7 @@ labs/<slug>/
 - Pas de relecture d'un fichier qu'on vient d'éditer. Pas de longs récapitulatifs du code dans les réponses.
 - Une expérience = une conversation quand c'est possible.
 
-## 9. Git et déploiement
+## 10. Git et déploiement
 
 - Une branche par chantier : `lab/<slug>` pour une expérience, `shell/<sujet>` pour la coquille, `chore/<sujet>` pour l'outillage.
 - On part toujours de `main` à jour. On merge sur `main` seulement après validation de l'utilisateur.
@@ -103,7 +131,7 @@ labs/<slug>/
 - Messages de commit en français, courts, à l'impératif.
 - Ne jamais commiter de secrets ni de fichier `.env`.
 
-## 10. Style
+## 11. Style
 
 - Jamais de tiret cadratin ni demi-cadratin, nulle part : utiliser `-`.
 - Code et noms de fichiers en anglais, commentaires et textes en français (plus la traduction anglaise des textes).
