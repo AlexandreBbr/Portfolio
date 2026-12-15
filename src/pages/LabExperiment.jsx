@@ -40,7 +40,7 @@ function ExperimentShell({ lab }) {
   return (
     <section className="max-w-6xl mx-auto px-4 pt-24 pb-12">
       <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-        <Link to="/lab" className="flex items-center gap-2 text-sm text-gray-400 hover:text-indigo-300 transition">
+        <Link to="/lab" className="flex items-center gap-2 text-sm text-gray-400 hover:text-accent-200 transition">
           <ArrowLeft size={16} aria-hidden="true" />
           {t("lab.back")}
         </Link>
@@ -49,7 +49,7 @@ function ExperimentShell({ lab }) {
             href={lab.source}
             target="_blank"
             rel="noreferrer"
-            className="flex items-center gap-2 text-sm text-gray-400 hover:text-indigo-300 transition"
+            className="flex items-center gap-2 text-sm text-gray-400 hover:text-accent-200 transition"
           >
             <Github size={16} aria-hidden="true" />
             {t("lab.source")}
@@ -70,7 +70,7 @@ function ExperimentShell({ lab }) {
 
       {lab.showcase && (
         <aside className="mt-10 rounded-2xl border border-gray-800 bg-gray-900/60 p-6">
-          <h2 className="text-sm uppercase tracking-wider text-indigo-300 mb-2">{t("lab.showcase")}</h2>
+          <h2 className="text-sm uppercase tracking-wider text-accent-200 mb-2">{t("lab.showcase")}</h2>
           <p className="text-gray-300">{localized(lab.showcase, lng)}</p>
         </aside>
       )}

@@ -3,12 +3,9 @@ import { useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 import Hero from "../components/Hero";
-import About from "../components/About";
-import Experience from "../components/Experience";
+import LabShowcase from "../components/LabShowcase";
 import Projects from "../components/Projects";
-import LabTeaser from "../components/LabTeaser";
-import Skills from "../components/Skills";
-import Contact from "../components/Contact";
+import About from "../components/About";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 
 export default function Home() {
@@ -30,12 +27,9 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <About />
-      <Experience />
+      <LabShowcase />
       <Projects />
-      <LabTeaser />
-      <Skills />
-      <Contact />
+      <About />
     </>
   );
 }

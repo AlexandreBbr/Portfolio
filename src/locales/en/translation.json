@@ -10,11 +10,14 @@
         "home": "Back to home"
     },
     "hero": {
-        "title": "From low-level code to apps in production.",
-        "subtitle": "Web and mobile apps, security and server administration, built on solid foundations in C, C++ and Rust.",
+        "kicker": "Alexandre B. · software developer",
+        "titleStart": "I build software,",
+        "titleHighlight": "then I play with it in the lab.",
+        "subtitle": "A Rust interpreter, a C++ raytracer, quantum simulators... and a lab of one-shot experiments you can try right in your browser: games, tools, art and a few qubits.",
+        "labBtn": "Enter the lab",
         "projectsBtn": "See my projects",
-        "contactBtn": "Contact me",
-        "kicker": "Software and web developer"
+        "terminalCommand": "./run --random-idea",
+        "terminalOutput": "> compiling something fun... it might even be useful."
     },
     "projects": {
         "title": "Projects",
@@ -84,79 +87,23 @@
             "imageCaption": "Render of the demo scene"
         }
     },
-    "contact": {
-        "title": "Contact",
-        "text": "A position, a contract? Reach out on LinkedIn or take a look at my code on GitHub."
-    },
     "navbar": {
-        "hero": "Home",
+        "lab": "Lab",
         "projects": "Projects",
-        "contact": "Contact",
-        "about": "About",
-        "skills": "Skills",
-        "experience": "Experience",
-        "lab": "Lab"
+        "about": "About"
     },
     "footer": {
         "text": "All rights reserved."
     },
     "about": {
-        "title": "About",
-        "p1": "Trained at Epitech, I work on web and mobile apps as much as on low-level code. I designed and shipped a mobile app used in production, secured a fleet of several hundred websites and migrated entire hosting accounts between servers.",
-        "p2": "On the project side, I wrote the interpreter of a scripting language in Rust, and I am teaching myself quantum computing. I like understanding what happens under the hood and shipping clean, tested code.",
-        "cv": "Download my resume"
-    },
-    "skills": {
-        "title": "Skills",
-        "languages": "Languages",
-        "systems": "Low level and tools",
-        "items": {
-            "sockets": "Network programming",
-            "multithreading": "Multithreading",
-            "patterns": "Design patterns",
-            "rest": "REST APIs",
-            "compilers": "Compilers and interpreters",
-            "ai": "AI-assisted dev tools",
-            "noise": "Noise models"
-        },
-        "web": "Web and mobile",
-        "data": "Data and servers",
-        "quantum": "Quantum computing"
-    },
-    "experience": {
-        "title": "Experience",
-        "subtitle": "What I have put into practice on the job.",
-        "fullstack": {
-            "title": "Full stack development",
-            "items": [
-                "Designed and shipped a mobile and web app (TypeScript, Expo)",
-                "WordPress websites delivered from mockup to launch",
-                "Custom PHP CMS and SQL databases",
-                "Brought AI assistants into the production pipeline: team capacity tripled"
-            ]
-        },
-        "security": {
-            "title": "Web security",
-            "items": [
-                "Audit of 300+ WordPress sites spread across several servers",
-                "Fixed nearly all of the vulnerabilities found",
-                "Intrusion response: entry point found, sites cleaned, flaw fixed across the fleet"
-            ]
-        },
-        "servers": {
-            "title": "Server administration",
-            "items": [
-                "Migrated hosting accounts to new servers (WHM, cPanel)",
-                "Moved files, databases, DNS, email and certificates"
-            ]
-        },
-        "management": {
-            "title": "Project management",
-            "items": [
-                "Wrote specifications and followed projects through",
-                "Liaison between clients and developers",
-                "Coordinated a team of six using agile methods"
-            ]
+        "title": "About me",
+        "p1": "I'm Alexandre, a software developer trained at Epitech. I like understanding what happens under the hood: I built the interpreter of a scripting language in Rust, a multithreaded raytracer in C++ and a networked multiplayer game.",
+        "p2": "I'm also teaching myself quantum computing, and this lab is where I try every idea that crosses my mind, from games to quantum toys.",
+        "contact": "Looking for a developer? Reach out on LinkedIn or take a look at my code on GitHub.",
+        "stack": {
+            "languages": "Languages",
+            "web": "Web",
+            "quantum": "Quantum"
         }
     },
     "common": {
@@ -182,13 +129,6 @@
             "quantum": "Quantum",
             "ai": "AI",
             "misc": "Misc"
-        },
-        "teaser": {
-            "title": "The Lab",
-            "text": "Beyond the portfolio: games, tools, generative art and quantum experiments you can play with right in your browser.",
-            "cta": "Enter the lab",
-            "count_one": "{{count}} experiment to try",
-            "count_other": "{{count}} experiments to try"
         }
     },
     "notFound": {
@@ -196,5 +136,24 @@
         "text": "This page does not exist, or it has wandered off to another lab.",
         "home": "Back to home",
         "lab": "Visit the lab"
+    },
+    "home": {
+        "lab": {
+            "title": "A lab for every idea",
+            "subtitle": "Things that don't fit in a CV: one-shot experiments, each with its own stack. Some are useful, most are just fun.",
+            "latest": "Latest experiments",
+            "cta": "Open the lab",
+            "soon": "coming soon",
+            "count_one": "{{count}} experiment",
+            "count_other": "{{count}} experiments",
+            "categories": {
+                "games": "Playable things, from tiny arcade games to a racing game.",
+                "tools": "Useful (or almost) tools, like how many qubits your PC can simulate.",
+                "art": "Generative art and canvases to paint on.",
+                "quantum": "Quantum computing made visual and hands-on.",
+                "ai": "Experiments built with and around AI.",
+                "misc": "Everything else that crossed my mind."
+            }
+        }
     }
 }

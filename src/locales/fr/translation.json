@@ -10,11 +10,14 @@
         "home": "Retour à l'accueil"
     },
     "hero": {
-        "title": "Du code bas niveau aux applications en production.",
-        "subtitle": "Applications web et mobiles, sécurité et administration de serveurs, avec des bases solides en C, C++ et Rust.",
+        "kicker": "Alexandre B. · développeur logiciel",
+        "titleStart": "Je développe des logiciels,",
+        "titleHighlight": "puis je joue avec dans le lab.",
+        "subtitle": "Un interpréteur en Rust, un raytracer en C++, des simulateurs quantiques... et un lab d'expériences one shot à tester directement dans ton navigateur : jeux, outils, art et quelques qubits.",
+        "labBtn": "Entrer dans le lab",
         "projectsBtn": "Voir mes projets",
-        "contactBtn": "Me contacter",
-        "kicker": "Développeur logiciel et web"
+        "terminalCommand": "./run --random-idea",
+        "terminalOutput": "> compilation d'un truc fun... qui sera peut-être même utile."
     },
     "projects": {
         "title": "Projets",
@@ -84,79 +87,23 @@
             "imageCaption": "Rendu de la scène de démo"
         }
     },
-    "contact": {
-        "title": "Contact",
-        "text": "Un poste, une mission ? Écrivez-moi sur LinkedIn ou jetez un œil à mon code sur GitHub."
-    },
     "navbar": {
-        "hero": "Accueil",
+        "lab": "Lab",
         "projects": "Projets",
-        "contact": "Contact",
-        "about": "À propos",
-        "skills": "Compétences",
-        "experience": "Expérience",
-        "lab": "Lab"
+        "about": "À propos"
     },
     "footer": {
         "text": "Tous droits réservés."
     },
     "about": {
-        "title": "À propos",
-        "p1": "Développeur formé à Epitech, je travaille aussi bien sur des applications web et mobiles que sur du code bas niveau. J'ai conçu et publié une application mobile en production, sécurisé un parc de plusieurs centaines de sites et migré des hébergements complets entre serveurs.",
-        "p2": "Côté projets, j'ai écrit l'interpréteur d'un langage de script en Rust et je me forme en autodidacte à l'informatique quantique. J'aime comprendre ce qui se passe sous le capot et livrer un code propre et testé.",
-        "cv": "Télécharger mon CV"
-    },
-    "skills": {
-        "title": "Compétences",
-        "languages": "Langages",
-        "systems": "Bas niveau et outils",
-        "items": {
-            "sockets": "Programmation réseau",
-            "multithreading": "Multithreading",
-            "patterns": "Patrons de conception",
-            "rest": "API REST",
-            "compilers": "Compilation et interprétation",
-            "ai": "Outils de développement IA",
-            "noise": "Modèles de bruit"
-        },
-        "web": "Web et mobile",
-        "data": "Données et serveurs",
-        "quantum": "Informatique quantique"
-    },
-    "experience": {
-        "title": "Expérience",
-        "subtitle": "Ce que j'ai mis en pratique en entreprise.",
-        "fullstack": {
-            "title": "Développement full stack",
-            "items": [
-                "Conception et publication d'une application mobile et web (TypeScript, Expo)",
-                "Sites WordPress livrés de la maquette à la mise en ligne",
-                "CMS sur mesure en PHP et bases de données SQL",
-                "Intégration d'assistants IA dans la production : capacité de l'équipe multipliée par trois"
-            ]
-        },
-        "security": {
-            "title": "Sécurité web",
-            "items": [
-                "Audit d'un parc de plus de 300 sites WordPress répartis sur plusieurs serveurs",
-                "Correction de la quasi-totalité des vulnérabilités relevées",
-                "Réponse à une intrusion : point d'entrée identifié, sites nettoyés, faille corrigée sur tout le parc"
-            ]
-        },
-        "servers": {
-            "title": "Administration de serveurs",
-            "items": [
-                "Migration de comptes d'hébergement vers de nouveaux serveurs (WHM, cPanel)",
-                "Transfert des fichiers, bases de données, DNS, courriels et certificats"
-            ]
-        },
-        "management": {
-            "title": "Gestion de projet",
-            "items": [
-                "Rédaction de cahiers des charges et suivi de projets",
-                "Liaison entre clients et développeurs",
-                "Coordination d'une équipe de six personnes en méthode agile"
-            ]
+        "title": "À propos de moi",
+        "p1": "Je suis Alexandre, développeur logiciel formé à Epitech. J'aime comprendre ce qui se passe sous le capot : j'ai écrit l'interpréteur d'un langage de script en Rust, un raytracer multithreadé en C++ et un jeu multijoueur en réseau.",
+        "p2": "Je me forme aussi en autodidacte à l'informatique quantique, et ce lab est l'endroit où je teste toutes les idées qui me passent par la tête, des jeux aux jouets quantiques.",
+        "contact": "Tu cherches un développeur ? Écris-moi sur LinkedIn ou jette un œil à mon code sur GitHub.",
+        "stack": {
+            "languages": "Langages",
+            "web": "Web",
+            "quantum": "Quantique"
         }
     },
     "common": {
@@ -182,13 +129,6 @@
             "quantum": "Quantique",
             "ai": "IA",
             "misc": "Divers"
-        },
-        "teaser": {
-            "title": "Le Lab",
-            "text": "Au-delà du portfolio : des jeux, des outils, de l'art génératif et des expériences quantiques à tester directement dans ton navigateur.",
-            "cta": "Entrer dans le lab",
-            "count_one": "{{count}} expérience à tester",
-            "count_other": "{{count}} expériences à tester"
         }
     },
     "notFound": {
@@ -196,5 +136,24 @@
         "text": "Cette page n'existe pas, ou elle s'est échappée vers un autre labo.",
         "home": "Retour à l'accueil",
         "lab": "Visiter le lab"
+    },
+    "home": {
+        "lab": {
+            "title": "Un lab pour chaque idée",
+            "subtitle": "Ce qui ne rentre pas dans un CV : des expériences one shot, chacune avec sa propre stack. Certaines sont utiles, la plupart sont juste fun.",
+            "latest": "Dernières expériences",
+            "cta": "Ouvrir le lab",
+            "soon": "bientôt",
+            "count_one": "{{count}} expérience",
+            "count_other": "{{count}} expériences",
+            "categories": {
+                "games": "Des choses jouables, du mini jeu d'arcade au jeu de course.",
+                "tools": "Des outils utiles (ou presque), comme le nombre de qubits que ton PC peut simuler.",
+                "art": "De l'art génératif et des toiles où peindre.",
+                "quantum": "L'informatique quantique, en visuel et à manipuler.",
+                "ai": "Des expériences construites avec et autour de l'IA.",
+                "misc": "Tout le reste de ce qui m'est passé par la tête."
+            }
+        }
     }
 }

@@ -4,7 +4,7 @@ import { m, AnimatePresence } from "framer-motion";
 import { useTranslation } from "react-i18next";
 
 import Navbar from "./components/Navbar";
-import Parallax from "./components/Parallax";
+import Background from "./components/Background";
 import PageLoader from "./components/PageLoader";
 import Home from "./pages/Home";
 
@@ -41,12 +41,12 @@ export default function App() {
     <div className="relative min-h-screen flex flex-col bg-gray-950 text-white font-sans overflow-hidden">
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-full focus:bg-indigo-500 focus:text-white"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-full focus:bg-accent-300 focus:text-gray-950"
       >
         {t("a11y.skip")}
       </a>
       <ScrollToTopOnNavigate />
-      <Parallax />
+      <Background />
       <Navbar />
       <main id="main" className="relative z-10 flex-1">
         <Suspense fallback={<PageLoader />}>
@@ -67,7 +67,7 @@ export default function App() {
           <m.button
             key="scroll-top"
             onClick={() => window.scrollTo({ top: 0 })}
-            className="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-indigo-500 text-white flex items-center justify-center shadow-xl hover:bg-indigo-600 transition-colors duration-300 z-50"
+            className="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-accent-300 text-gray-950 flex items-center justify-center shadow-xl hover:bg-accent-200 transition-colors duration-300 z-50"
             initial={{ opacity: 0, scale: 0 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0 }}

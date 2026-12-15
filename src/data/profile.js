@@ -1,50 +1,16 @@
-export const CV_URL = null;
+export const SECTIONS = ["hero", "lab", "projects", "about"];
 
-export const SECTIONS = ["hero", "about", "experience", "projects", "skills", "contact"];
+export const NAV_SECTIONS = ["projects", "about"];
 
 export const LINKS = {
   github: "https://github.com/AlexandreBbr",
   linkedin: "https://www.linkedin.com/in/alexandre-b-b123a91b8/",
 };
 
-export const EXPERIENCE = ["fullstack", "security", "servers", "management"];
-
-export const SKILLS = [
-  { key: "languages", items: ["C", "C++", "Rust", "Python", "JavaScript", "TypeScript", "PHP"] },
-  {
-    key: "web",
-    items: [
-      "React",
-      "Next.js",
-      "Angular",
-      "React Native (Expo)",
-      "Node.js",
-      "Express",
-      "Tailwind CSS",
-      "skills.items.rest",
-      "WordPress",
-    ],
-  },
-  {
-    key: "data",
-    items: ["SQL", "MongoDB", "Redis", "WHM / cPanel", "DNS", "Docker"],
-  },
-  {
-    key: "systems",
-    items: [
-      "skills.items.sockets",
-      "skills.items.multithreading",
-      "skills.items.compilers",
-      "skills.items.patterns",
-      "Linux",
-      "Git",
-      "skills.items.ai",
-    ],
-  },
-  {
-    key: "quantum",
-    items: ["Qiskit", "Qiskit Aer", "NumPy", "Numba", "OpenQASM", "skills.items.noise"],
-  },
+export const STACK = [
+  { key: "languages", items: ["C", "C++", "Rust", "Python", "TypeScript"] },
+  { key: "web", items: ["React", "Node.js", "Tailwind CSS", "WebAssembly"] },
+  { key: "quantum", items: ["Qiskit", "NumPy", "Numba", "OpenQASM"] },
 ];
 
 export const PROJECTS = [

@@ -5,7 +5,7 @@ import { FlaskConical, Menu, X } from "lucide-react";
 import { m, AnimatePresence } from "framer-motion";
 import LanguageSwitcher from "./LanguageSwitcher";
 import useActiveSection from "../hooks/useActiveSection";
-import { SECTIONS } from "../data/profile";
+import { NAV_SECTIONS } from "../data/profile";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -16,7 +16,7 @@ export default function Navbar() {
   const onLab = pathname.startsWith("/lab");
   const activeSection = useActiveSection(onHome);
 
-  const links = SECTIONS.map((id) => ({ id, label: t(`navbar.${id}`) }));
+  const links = NAV_SECTIONS.map((id) => ({ id, label: t(`navbar.${id}`) }));
 
   const goToSection = (id) => {
     setIsOpen(false);
@@ -25,7 +25,7 @@ export default function Navbar() {
   };
 
   const linkClass = (active) =>
-    `hover:text-indigo-400 transition ${active ? "text-indigo-400 font-semibold" : ""}`;
+    `hover:text-accent-300 transition ${active ? "text-accent-300 font-semibold" : ""}`;
 
   const labLink = (extraClass = "") => (
     <Link
@@ -40,9 +40,9 @@ export default function Navbar() {
   );
 
   return (
-    <header className="fixed top-0 left-0 w-full z-50 bg-gray-950/90 backdrop-blur-sm border-b border-gray-800">
-      <nav className="max-w-6xl mx-auto flex items-center justify-between p-4">
-        <button onClick={() => goToSection("hero")} className="text-lg font-bold text-indigo-400" aria-label={t("a11y.home")}>
+    <header className="fixed top-0 left-0 w-full z-50 bg-gray-950/80 backdrop-blur-md border-b border-gray-800/80">
+      <nav className="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
+        <button onClick={() => goToSection("hero")} className="font-mono font-bold text-accent-300" aria-label={t("a11y.home")}>
           Alexandre B.
         </button>
 
