@@ -110,8 +110,6 @@
         "lab": {
             "title": "The lab",
             "subtitle": "Small projects built in an evening or a weekend, each with its own stack. Some are useful, some not really.",
-            "latest": "Latest additions",
-            "cta": "See the whole lab",
             "soon": "soon",
             "count_one": "{{count}} experiment",
             "count_other": "{{count}} experiments",

@@ -110,8 +110,6 @@
         "lab": {
             "title": "Le lab",
             "subtitle": "Des petits projets faits en une soirée ou un week-end, chacun avec sa techno. Certains servent à quelque chose, d'autres pas vraiment.",
-            "latest": "Les derniers ajouts",
-            "cta": "Voir tout le lab",
             "soon": "bientôt",
             "count_one": "{{count}} expérience",
             "count_other": "{{count}} expériences",

@@ -1,12 +1,8 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { ArrowRight } from "lucide-react";
 import SectionWrapper, { SectionTitle } from "./SectionWrapper";
-import LabCard from "./LabCard";
 import { CATEGORIES, LABS } from "../lab/registry";
 import { CATEGORY_ICONS } from "../lab/categoryIcons";
-
-const LATEST_COUNT = 3;
 
 export default function LabShowcase() {
   const { t } = useTranslation();
@@ -41,24 +37,6 @@ export default function LabShowcase() {
             </Link>
           );
         })}
-      </div>
-
-      {LABS.length > 0 && (
-        <div className="mt-14">
-          <h3 className="text-xl font-semibold mb-6">{t("home.lab.latest")}</h3>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {LABS.slice(0, LATEST_COUNT).map((lab) => (
-              <LabCard key={lab.slug} lab={lab} />
-            ))}
-          </div>
-        </div>
-      )}
-
-      <div className="mt-10">
-        <Link to="/lab" className="btn-primary">
-          {t("home.lab.cta")}
-          <ArrowRight size={18} aria-hidden="true" />
-        </Link>
       </div>
     </SectionWrapper>
   );
