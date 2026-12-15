@@ -134,6 +134,12 @@ Chaque expérience est optimisée aux petits oignons, surtout les plus lourdes (
 - Un bouton retour vers le Lab et un lien vers le code source.
 - Si l'expérience lit des infos de l'appareil (RAM, GPU...), rien ne quitte le navigateur.
 
+**Identité visuelle libre** : chaque expérience peut avoir son propre style (typo, fond, couleurs, ambiance), sans suivre celui du site. Seul le cadre autour reste celui du site : barre de navigation, bouton retour, titre et encart "ce que ça montre".
+
+- Le style d'une expérience ne fuit jamais hors d'elle : classes Tailwind, CSS Modules, ou CSS sous une classe racine propre à l'expérience. Pas de règle globale sur `body`, `html` ou des balises nues.
+- Une police spécifique est auto-hébergée dans `assets/`, en WOFF2, avec un sous-ensemble de caractères (latin) et `font-display: swap`. Elle compte dans le budget de l'expérience et ne se charge qu'avec elle.
+- Contraste lisible et focus clavier visible, quel que soit le style.
+
 ## 9. Économie de tokens (règles pour Claude)
 
 - Pour travailler sur une expérience, lire d'abord son `README.md`, puis uniquement les fichiers de son dossier.
