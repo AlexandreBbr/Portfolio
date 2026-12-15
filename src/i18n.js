@@ -16,7 +16,12 @@ i18n
     supportedLngs: ["fr", "en"],
     nonExplicitSupportedLngs: true,
     load: "languageOnly",
-    fallbackLng: "fr",
+    fallbackLng: "en",
+    // Anglais par défaut : seul un choix explicite du visiteur (mémorisé) affiche le français.
+    detection: {
+      order: ["localStorage"],
+      caches: ["localStorage"]
+    },
     interpolation: {
       escapeValue: false
     }

@@ -3,7 +3,7 @@ import { m } from "framer-motion";
 
 export default function LanguageSwitcher() {
   const { t, i18n } = useTranslation();
-  const current = i18n.resolvedLanguage || "fr";
+  const current = i18n.resolvedLanguage || "en";
   const next = current === "fr" ? "en" : "fr";
 
   return (
