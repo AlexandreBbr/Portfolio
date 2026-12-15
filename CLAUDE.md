@@ -72,15 +72,20 @@ labs/<slug>/
 - Toute fonction qui appelle une IA payante a une limite de requêtes par visiteur et une taille max de requête.
 - Pas de base de données sans accord explicite de l'utilisateur.
 
-## 6. Qualité minimale de chaque expérience
+## 6. Langues
 
-- Textes en français et en anglais.
+- Tout texte visible est toujours écrit en anglais ET en français, sans exception (coquille, expériences, fiches `meta.js`, messages d'erreur, balises meta SEO).
+- L'anglais est la langue par défaut partout : au premier chargement, en `fallbackLng`, dans `<html lang>` et les balises meta de `index.html`. Le français s'affiche seulement si le visiteur le choisit, et ce choix est mémorisé.
+- Une clé ajoutée dans une langue est ajoutée dans l'autre dans le même commit.
+
+## 7. Qualité minimale de chaque expérience
+
 - Fonctionne au clavier, respecte `prefers-reduced-motion`.
 - Sur mobile : fonctionne, ou affiche un message clair qui explique pourquoi pas.
 - Un bouton retour vers le Lab et un lien vers le code source.
 - Si l'expérience lit des infos de l'appareil (RAM, GPU...), rien ne quitte le navigateur.
 
-## 7. Économie de tokens (règles pour Claude)
+## 8. Économie de tokens (règles pour Claude)
 
 - Pour travailler sur une expérience, lire d'abord son `README.md`, puis uniquement les fichiers de son dossier.
 - Ne jamais lire `node_modules/`, `dist/`, `package-lock.json`, les `.wasm`, les images, ni les sorties de build.
@@ -90,7 +95,7 @@ labs/<slug>/
 - Pas de relecture d'un fichier qu'on vient d'éditer. Pas de longs récapitulatifs du code dans les réponses.
 - Une expérience = une conversation quand c'est possible.
 
-## 8. Git et déploiement
+## 9. Git et déploiement
 
 - Une branche par chantier : `lab/<slug>` pour une expérience, `shell/<sujet>` pour la coquille, `chore/<sujet>` pour l'outillage.
 - On part toujours de `main` à jour. On merge sur `main` seulement après validation de l'utilisateur.
@@ -98,7 +103,7 @@ labs/<slug>/
 - Messages de commit en français, courts, à l'impératif.
 - Ne jamais commiter de secrets ni de fichier `.env`.
 
-## 9. Style
+## 10. Style
 
 - Jamais de tiret cadratin ni demi-cadratin, nulle part : utiliser `-`.
 - Code et noms de fichiers en anglais, commentaires et textes en français (plus la traduction anglaise des textes).
