@@ -133,7 +133,8 @@ Les textes doivent sonner comme Alexandre qui parle, pas comme une IA ou une pla
 
 - Simple et direct, à la première personne, tutoiement en français. Phrases courtes, mots de tous les jours.
 - Chaque langue s'écrit naturellement dans cette langue : pas de français qui sent la traduction de l'anglais, et inversement.
-- À éviter : formules marketing ("plongez dans", "découvrez", "au-delà de"), deux-points à répétition, énumérations de trois par réflexe, une blague par phrase, parenthèses ironiques, superlatifs, listes à puces partout.
+- À éviter : formules marketing ("plongez dans", "découvrez", "au-delà de"), deux-points à répétition, énumérations de trois par réflexe, une blague par phrase, superlatifs, listes à puces partout.
+- Le ton d'Alexandre, à imiter : décontracté et autodérision, avec des petites touches comme "(enfin)", "... hum..." ou "parce qu'il en faut bien un peu". Exemples écrits par lui : "Des petits projets qui me passent par la tête. Certains peuvent servir à quelque chose, et d'autres sont... hum... présents." / "Des jeux (enfin) optimisés." / "Des outils qui peuvent servir ou pas."
 - Pas de texte qui s'adresse aux recruteurs ou qui explique ce que le projet "démontre" : le projet parle de lui-même.
 - L'humour est permis mais léger, une touche par bloc au plus.
 - Avant de valider un texte : est-ce qu'une vraie personne l'écrirait comme ça ? Sinon, le réécrire plus simplement.

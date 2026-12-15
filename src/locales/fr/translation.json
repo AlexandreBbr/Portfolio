@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Alexandre B. · Développeur logiciel"
+        "title": "Alexandre B. · Développeur & ingénieur logiciel"
     },
     "a11y": {
         "skip": "Aller au contenu",
@@ -10,7 +10,7 @@
         "home": "Retour à l'accueil"
     },
     "hero": {
-        "kicker": "Alexandre B. · développeur",
+        "kicker": "Alexandre B. · développeur & ingénieur logiciel",
         "titleStart": "Je fais du logiciel,",
         "titleHighlight": "et des expériences un peu inutiles.",
         "subtitle": "J'ai été formé à Epitech. Ici il y a mes projets d'école et de quantique, et un lab où je teste tout ce qui me passe par la tête.",
@@ -68,8 +68,8 @@
     "about": {
         "title": "À propos",
         "p1": "Je m'appelle Alexandre, j'ai été formé à Epitech. Ce qui me plaît le plus, c'est comprendre comment les choses marchent en dessous. J'ai écrit l'interpréteur d'un langage de script en Rust, un raytracer en C++ et un jeu multijoueur en réseau.",
-        "p2": "En ce moment j'apprends l'informatique quantique tout seul. Le lab, c'est là que je mets tout ce que j'ai envie de tester.",
-        "contact": "Pour me contacter, le plus simple c'est LinkedIn.",
+        "p2": "En ce moment j'apprends l'informatique quantique tout seul. Le lab, c'est là que je mets tout ce que j'ai envie de tester (même les idées un peu bizarres).",
+        "contact": "Pour me contacter, le plus simple c'est LinkedIn. Sinon mon code est sur GitHub.",
         "stack": {
             "languages": "Langages",
             "web": "Web",
@@ -82,14 +82,14 @@
     "lab": {
         "kicker": "Expériences",
         "title": "Le lab",
-        "subtitle": "Des petits projets faits pour tester des idées. Tout tourne dans ton navigateur.",
+        "subtitle": "Des petits projets qui me passent par la tête. Tout tourne dans le navigateur, rien à installer.",
         "filter": "Filtrer par catégorie",
-        "empty": "Rien ici pour l'instant, ça arrive.",
+        "empty": "Rien ici pour l'instant... ça arrive.",
         "techs": "Technologies",
         "back": "Retour au lab",
         "source": "Code source",
         "loading": "Chargement de l'expérience...",
-        "error": "Quelque chose a planté. Recharge la page pour réessayer.",
+        "error": "Oups, ça a planté. Recharge la page pour réessayer.",
         "categories": {
             "all": "Tout",
             "games": "Jeux",
@@ -102,24 +102,24 @@
     },
     "notFound": {
         "title": "Page introuvable",
-        "text": "Cette page n'existe pas.",
+        "text": "Cette page n'existe pas... ou alors elle s'est perdue dans le lab.",
         "home": "Retour à l'accueil",
         "lab": "Visiter le lab"
     },
     "home": {
         "lab": {
             "title": "Le lab",
-            "subtitle": "Des petits projets faits en une soirée ou un week-end, chacun avec sa techno. Certains servent à quelque chose, d'autres pas vraiment.",
+            "subtitle": "Des petits projets qui me passent par la tête. Certains peuvent servir à quelque chose, et d'autres sont... hum... présents.",
             "soon": "bientôt",
             "count_one": "{{count}} expérience",
             "count_other": "{{count}} expériences",
             "categories": {
-                "games": "Des jeux, du petit truc d'arcade au jeu de course.",
-                "tools": "Des outils, comme calculer combien de qubits ton PC peut simuler.",
-                "art": "De l'art génératif, et de quoi peindre.",
-                "quantum": "De l'informatique quantique qu'on peut manipuler.",
-                "ai": "Des expériences avec de l'IA.",
-                "misc": "Le reste."
+                "games": "Des jeux (enfin) optimisés.",
+                "tools": "Des outils qui peuvent servir ou pas.",
+                "art": "De quoi exprimer de belles choses.",
+                "quantum": "Des qubits, beaucoup de qubits (enfin, autant que ton PC le permet).",
+                "ai": "De l'IA, parce qu'il en faut bien un peu.",
+                "misc": "Tout ce qui ne rentre nulle part ailleurs."
             }
         }
     }
