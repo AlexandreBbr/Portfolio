@@ -82,7 +82,7 @@
     "lab": {
         "kicker": "Experiments",
         "title": "The lab",
-        "subtitle": "Small projects that pop into my head. Everything runs in your browser, nothing to install.",
+        "subtitle": "Small projects that pop into my head. Everything runs in the browser, nothing to install.",
         "filter": "Filter by category",
         "empty": "Nothing here yet... it's coming.",
         "techs": "Technologies",

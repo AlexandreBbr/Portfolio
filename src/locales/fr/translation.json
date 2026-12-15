@@ -82,7 +82,7 @@
     "lab": {
         "kicker": "Expériences",
         "title": "Le lab",
-        "subtitle": "Des petits projets qui me passent par la tête. Tout tourne dans ton navigateur, rien à installer.",
+        "subtitle": "Des petits projets qui me passent par la tête. Tout tourne dans le navigateur, rien à installer.",
         "filter": "Filtrer par catégorie",
         "empty": "Rien ici pour l'instant... ça arrive.",
         "techs": "Technologies",
