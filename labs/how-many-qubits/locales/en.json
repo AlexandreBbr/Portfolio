@@ -1,86 +1,86 @@
 {
-    "detecting": "Inspecting your hardware...",
-    "intro": "Simulating a quantum computer on a classical one costs memory, and every extra qubit doubles it. Let's see how far your hardware goes, and what that is (barely) good for.",
-    "disclaimer": "Estimates assume a perfect simulator using 75% of your memory. Browsers hide or round some values (RAM is rounded and capped, the GPU name may be hidden), so adjust the fields to your real hardware.",
+    "detecting": "Looking at your hardware...",
+    "intro": "To simulate a quantum computer on a regular PC, you have to keep the whole state in memory, and each extra qubit doubles the space needed. So it adds up fast.",
+    "disclaimer": "This assumes the simulator can use 75% of your RAM. Browsers don't always report the real amount, so fix it if needed.",
     "specs": {
-        "title": "Your machine",
+        "title": "Your setup",
         "threads": "CPU threads",
-        "ramReported": "RAM seen by the browser",
-        "ramCapped": "{{value}} GB or more (browsers cap this value)",
-        "gpu": "Graphics",
-        "unknown": "Hidden by your browser",
-        "privacy": "Everything is detected and computed in your browser. Nothing is sent anywhere.",
-        "ramInput": "Your real RAM",
-        "vramInput": "GPU memory (VRAM)",
+        "ramReported": "Detected RAM",
+        "ramCapped": "{{value}} GB or more",
+        "gpu": "GPU",
+        "unknown": "Unknown",
+        "privacy": "Everything is computed in your browser, nothing gets sent.",
+        "ramInput": "Your RAM",
+        "vramInput": "VRAM",
         "none": "None",
         "precision": "Precision",
-        "single": "Single (complex64)",
-        "double": "Double (complex128)",
-        "method": "Simulation method",
+        "single": "Single",
+        "double": "Double",
+        "method": "Method",
         "stateVector": "State vector",
-        "densityMatrix": "Density matrix (with noise)"
+        "densityMatrix": "Density matrix"
     },
     "result": {
         "kicker": "Your PC can simulate",
         "qubits_one": "qubit",
         "qubits_other": "qubits",
-        "vram_one": "and {{count}} qubit on GPU memory alone",
-        "vram_other": "and {{count}} qubits on GPU memory alone",
-        "staircase": "Memory needed, qubit by qubit",
-        "nextQubit": "One more qubit would need about {{bytes}} of RAM. You have {{ram}}."
+        "vram_one": "{{count}} with VRAM alone",
+        "vram_other": "{{count}} with VRAM alone",
+        "staircase": "Memory needed",
+        "nextQubit": "One more qubit would need about {{bytes}} of RAM (you have {{ram}})."
     },
     "verdicts": [
         {
-            "title": "Quantum pocket calculator",
-            "text": "Enough to simulate a quantum coin toss with style. Real quantum chips are not worried, but your toaster might be."
+            "title": "Not much",
+            "text": "Enough to play with a few quantum gates. For anything else, it's a bit tight."
         },
         {
-            "title": "Student lab bench",
-            "text": "You can run every textbook algorithm: Deutsch-Jozsa, Bernstein-Vazirani, a tiny Grover. Perfect for homework, useless for world domination."
+            "title": "Classroom level",
+            "text": "You can run the algorithms from a quantum course, Grover, Deutsch-Jozsa and so on. Not much more."
         },
         {
-            "title": "Respectable machine",
-            "text": "Solid gaming PC territory. You can simulate circuits big enough to be slow, and small enough to prove absolutely nothing."
+            "title": "Not bad",
+            "text": "That's what a decent PC gets. Circuits start getting slow, but they're still too small to be useful."
         },
         {
-            "title": "Workstation flex",
-            "text": "Every one of those qubits cost you a RAM stick. You can now wait minutes for results a real chip returns in microseconds."
+            "title": "Nice machine",
+            "text": "Every qubit past 30 costs a lot of RAM. Mostly you'll wait a long time for results a real chip gives in microseconds."
         },
         {
-            "title": "Server room energy",
-            "text": "That's datacenter territory. Your electricity bill is now entangled with your curiosity."
+            "title": "Server level",
+            "text": "This is datacenter hardware. Your power bill will notice."
         },
         {
-            "title": "Supercomputer, or a typo",
-            "text": "Either you run a national lab, or you added a few zeros to the RAM field. Either way, IBM would like a word."
+            "title": "Really?",
+            "text": "Either you work at a research lab, or there's an extra zero in the RAM field."
         }
     ],
     "facts": {
-        "title": "What is that good for?",
+        "title": "So what can you do with it?",
         "labels": {
-            "grover": "Grover's search",
-            "shor": "Shor's algorithm",
+            "grover": "Grover",
+            "shor": "Shor",
             "supercomputer": "Supercomputers",
             "willow": "Google Willow",
             "condor": "IBM Condor"
         },
-        "grover": "Searching {{items}} entries with Grover's algorithm takes {{iterations}} iterations, each one touching every amplitude. A plain for loop is done before your coffee.",
-        "shor": "With Shor's algorithm, your PC could factor numbers of up to {{bits}} bits, so {{max}} at most. Your phone's calculator does that instantly. Breaking RSA-2048 needs 4,099 perfect qubits.",
-        "supercomputer": "The biggest supercomputer simulations reach about {{reference}} qubits. You are {{gap}} qubits short, which means {{factor}} times more memory.",
-        "beyondSupercomputer": "You claim to beat supercomputer simulations (about {{reference}} qubits). Respect. Or double-check the RAM field.",
-        "willow": "Google's Willow chip has {{qubits}} qubits. Simulating it exactly would take {{bytes}}, about {{times}} times all the data humanity stores.",
-        "condor": "IBM Condor has {{qubits}} physical qubits. Its state vector holds a number of amplitudes with {{digits}} digits, while the observable universe has about 10⁸⁰ atoms."
+        "grover": "With Grover you can search {{items}} items in {{iterations}} iterations. But each iteration goes through the whole state, so a normal loop will be much faster.",
+        "shor": "With Shor you can factor numbers up to {{max}}. Breaking an RSA-2048 key would take 4,099 perfect qubits.",
+        "supercomputer": "The largest simulations on supercomputers are around {{reference}} qubits. You're {{gap}} qubits short, which means {{factor}} times more memory.",
+        "beyondSupercomputer": "That's more than supercomputer simulations (around {{reference}} qubits). You might want to double-check your RAM.",
+        "willow": "Google's Willow chip has {{qubits}} qubits. Simulating it would take {{bytes}}, about {{times}} times all the data stored in the world.",
+        "condor": "IBM Condor has {{qubits}} qubits. The number of amplitudes you'd need to store has {{digits}} digits. For comparison, there are about 10⁸⁰ atoms in the observable universe."
     },
     "benchmark": {
-        "title": "Actually try it",
-        "text": "Your browser builds a real quantum state and applies a Hadamard gate to every qubit, from 10 qubits up to {{max}} at most. It runs in a background thread so the page stays smooth. Each step doubles both memory and time.",
-        "start": "Run the benchmark",
+        "title": "Try it for real",
+        "text": "Your browser builds an actual quantum state and applies a Hadamard gate to every qubit, from 10 up to {{max}} qubits. It stops on its own when it gets too slow.",
+        "start": "Start",
         "again": "Run again",
         "stop": "Stop",
-        "running": "Simulating... each new qubit takes twice as long.",
-        "oom": "Your browser refused to allocate more memory: that is your real limit in this tab.",
-        "error": "The benchmark crashed. Your browser may not support module Web Workers.",
-        "result": "Your browser really simulated {{qubits}} qubits: one layer of Hadamard gates took {{ms}} ms. A real quantum chip applies a gate in about {{gateNs}} nanoseconds.",
-        "incorrect": "The final state looks wrong, which is suspicious. A precision issue?"
+        "running": "Running...",
+        "oom": "The browser refused to allocate more memory, that's your limit in this tab.",
+        "error": "The test crashed, your browser might not support Web Workers.",
+        "result": "Your browser simulated {{qubits}} qubits. Applying a gate to each one took {{ms}} ms, where a real chip takes about {{gateNs}} nanoseconds per gate.",
+        "incorrect": "The final state looks off, probably a precision issue."
     }
 }

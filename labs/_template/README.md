@@ -14,7 +14,7 @@ Copy this folder to `labs/<slug>/` to start a new experiment. Folders starting w
 
 | Field | Content |
 |---|---|
-| `title`, `tagline`, `showcase` | `{ en, fr }` texts for the lab card and page |
+| `title`, `tagline` | `{ en, fr }` texts for the lab card and page |
 | `category` | `games`, `tools`, `art`, `quantum`, `ai` or `misc` |
 | `techs` | Tech names shown on the card |
 | `thumbnail` | `null` or an imported 640x360 WebP/AVIF (40 KB max) |

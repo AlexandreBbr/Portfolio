@@ -67,13 +67,6 @@ function ExperimentShell({ lab }) {
           {localesReady ? <Experiment /> : <PageLoader label={t("lab.loading")} />}
         </Suspense>
       </LabErrorBoundary>
-
-      {lab.showcase && (
-        <aside className="mt-10 rounded-2xl border border-gray-800 bg-gray-900/60 p-6">
-          <h2 className="text-sm uppercase tracking-wider text-accent-200 mb-2">{t("lab.showcase")}</h2>
-          <p className="text-gray-300">{localized(lab.showcase, lng)}</p>
-        </aside>
-      )}
     </section>
   );
 }

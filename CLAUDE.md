@@ -25,7 +25,7 @@ Dossier d'une expérience :
 ```
 labs/<slug>/
   README.md     résumé pour Claude (40 lignes max, à jour)
-  meta.js       fiche : titre fr/en, catégorie, technos, vignette, statut, "ce que ça montre"
+  meta.js       fiche : titre et accroche fr/en, catégorie, technos, vignette, statut
   index.jsx     point d'entrée chargé à la demande
   locales/      fr.json et en.json propres à l'expérience
   assets/       images, sons, modèles de l'expérience
@@ -127,6 +127,17 @@ Chaque expérience est optimisée aux petits oignons, surtout les plus lourdes (
 - L'anglais est la langue par défaut partout : au premier chargement, en `fallbackLng`, dans `<html lang>` et les balises meta de `index.html`. Le français s'affiche seulement si le visiteur le choisit, et ce choix est mémorisé.
 - Une clé ajoutée dans une langue est ajoutée dans l'autre dans le même commit.
 
+### Ton des textes
+
+Les textes doivent sonner comme Alexandre qui parle, pas comme une IA ou une plaquette commerciale.
+
+- Simple et direct, à la première personne, tutoiement en français. Phrases courtes, mots de tous les jours.
+- Chaque langue s'écrit naturellement dans cette langue : pas de français qui sent la traduction de l'anglais, et inversement.
+- À éviter : formules marketing ("plongez dans", "découvrez", "au-delà de"), deux-points à répétition, énumérations de trois par réflexe, une blague par phrase, parenthèses ironiques, superlatifs, listes à puces partout.
+- Pas de texte qui s'adresse aux recruteurs ou qui explique ce que le projet "démontre" : le projet parle de lui-même.
+- L'humour est permis mais léger, une touche par bloc au plus.
+- Avant de valider un texte : est-ce qu'une vraie personne l'écrirait comme ça ? Sinon, le réécrire plus simplement.
+
 ## 8. Qualité minimale de chaque expérience
 
 - Fonctionne au clavier, respecte `prefers-reduced-motion`.
@@ -134,7 +145,7 @@ Chaque expérience est optimisée aux petits oignons, surtout les plus lourdes (
 - Un bouton retour vers le Lab et un lien vers le code source.
 - Si l'expérience lit des infos de l'appareil (RAM, GPU...), rien ne quitte le navigateur.
 
-**Identité visuelle libre** : chaque expérience peut avoir son propre style (typo, fond, couleurs, ambiance), sans suivre celui du site. Seul le cadre autour reste celui du site : barre de navigation, bouton retour, titre et encart "ce que ça montre".
+**Identité visuelle libre** : chaque expérience peut avoir son propre style (typo, fond, couleurs, ambiance), sans suivre celui du site. Seul le cadre autour reste celui du site : barre de navigation, bouton retour et titre.
 
 - Le style d'une expérience ne fuit jamais hors d'elle : classes Tailwind, CSS Modules, ou CSS sous une classe racine propre à l'expérience. Pas de règle globale sur `body`, `html` ou des balises nues.
 - Une police spécifique est auto-hébergée dans `assets/`, en WOFF2, avec un sous-ensemble de caractères (latin) et `font-display: swap`. Elle compte dans le budget de l'expérience et ne se charge qu'avec elle.
