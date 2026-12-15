@@ -128,12 +128,12 @@ Chaque expérience est optimisée aux petits oignons, surtout les plus lourdes (
 - Une branche par chantier : `lab/<slug>` pour une expérience, `shell/<sujet>` pour la coquille, `chore/<sujet>` pour l'outillage.
 - On part toujours de `main` à jour. On merge sur `main` seulement après validation de l'utilisateur.
 - Chaque push crée une preview Vercel : la tester avant de proposer le merge.
-- Messages de commit en français, courts, à l'impératif.
+- Messages de commit en anglais, courts, à l'impératif.
 - Ne jamais commiter de secrets ni de fichier `.env`.
 
 ## 11. Style
 
 - Jamais de tiret cadratin ni demi-cadratin, nulle part : utiliser `-`.
-- Code et noms de fichiers en anglais.
-- Pas de commentaire dans le code, sauf s'il est vraiment nécessaire : expliquer un choix non évident, un contournement, une contrainte de performance ou une formule. Jamais de commentaire qui répète ce que le code dit déjà. Un commentaire nécessaire est court et en français.
+- Tout ce qui vit dans le dépôt est en anglais, même si la conversation se fait en français : variables, fonctions, fichiers, dossiers, commentaires, messages de commit, noms de branches, README des expériences, logs et messages console. Seuls les textes traduits affichés aux visiteurs existent aussi en français (voir section 7).
+- Pas de commentaire dans le code, sauf s'il est vraiment nécessaire : expliquer un choix non évident, un contournement, une contrainte de performance ou une formule. Jamais de commentaire qui répète ce que le code dit déjà. Un commentaire nécessaire est court.
 - Un nom clair vaut mieux qu'un commentaire : renommer plutôt que commenter.
