@@ -31,21 +31,10 @@
             ],
             "imageCaption": "Excerpt of a Neutron program"
         },
-        "subtitle": "An app in production, school projects and personal quantum computing projects.",
+        "subtitle": "School projects and personal quantum computing projects.",
         "private": "Private repository",
         "code": "Source code",
         "proprietary": "Proprietary code",
-        "kiwanis": {
-            "short": "Mobile and web app for Kiwanis club members, published on Google Play.",
-            "full": "Mon Kiwanis brings a club's life into a single app: event calendar with attendance tracking, polls, news feed, fundraising campaign tracking and a member directory. I designed and built it end to end, from the TypeScript mobile app with Expo to the API, then published it on Google Play and as a web app.",
-            "highlights": [
-                "Designed and built end to end",
-                "Events and attendance, polls, social feed, directory",
-                "Fundraising campaign tracking",
-                "Published on Google Play and on the web"
-            ],
-            "imageCaption": "App screenshots"
-        },
         "qsim": {
             "short": "Quantum circuit simulator written from scratch in Python, checked against Qiskit and within 1.3x of qiskit-aer.",
             "full": "qsim simulates quantum circuits with two backends: a state vector, where gates are applied without ever building a huge matrix, and a density matrix that models noise (depolarizing, damping, T1/T2 relaxation, readout errors). The Numba kernels update the state in place, in parallel, and stay within 1.2-1.3x of qiskit-aer, the reference C++ simulator. It reads and writes OpenQASM 2 and supports mid-circuit measurement. 108 tests compare every backend to Qiskit on random circuits.",
@@ -69,8 +58,8 @@
             "imageCaption": "Fidelity by two-qubit gate count"
         },
         "groups": {
-            "pro": "Professional and school projects",
-            "perso": "Personal projects"
+            "pro": "School projects",
+            "perso": "Quantum projects"
         },
         "zappy": {
             "short": "Networked game where AI teams compete on a toroidal map. I built the AI client and the network side of the graphical interface.",

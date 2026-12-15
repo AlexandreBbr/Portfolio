@@ -31,21 +31,10 @@
             ],
             "imageCaption": "Extrait d'un programme Neutron"
         },
-        "subtitle": "Une application en production, des projets d'école et des projets personnels en informatique quantique.",
+        "subtitle": "Des projets d'école et des projets personnels en informatique quantique.",
         "private": "Dépôt privé",
         "code": "Code source",
         "proprietary": "Code propriétaire",
-        "kiwanis": {
-            "short": "Application mobile et web réservée aux membres des clubs Kiwanis, publiée sur Google Play.",
-            "full": "Mon Kiwanis rassemble la vie d'un club dans une seule application : agenda des événements avec suivi des présences, sondages, fil d'actualité, suivi des campagnes de financement et annuaire des membres. Je l'ai conçue et développée de bout en bout, de l'application mobile en TypeScript avec Expo jusqu'à l'API, puis publiée sur Google Play et en version web.",
-            "highlights": [
-                "Conçue et développée de bout en bout",
-                "Événements et présences, sondages, fil social, annuaire",
-                "Suivi des campagnes de financement",
-                "Publiée sur Google Play et en version web"
-            ],
-            "imageCaption": "Captures de l'application"
-        },
         "qsim": {
             "short": "Simulateur de circuits quantiques écrit de zéro en Python, vérifié contre Qiskit et aussi rapide que qiskit-aer à 1,3x près.",
             "full": "qsim simule des circuits quantiques avec deux moteurs : un vecteur d'état, où les portes s'appliquent sans jamais construire de matrice géante, et une matrice densité qui modélise le bruit (dépolarisation, amortissement, relaxation T1/T2, erreurs de lecture). Les noyaux de calcul compilés avec Numba mettent l'état à jour sur place, en parallèle, et restent à 1,2-1,3x de qiskit-aer, le simulateur C++ de référence. Le projet lit et écrit l'OpenQASM 2 et gère la mesure en cours de circuit. 108 tests comparent chaque moteur à Qiskit sur des circuits aléatoires.",
@@ -69,8 +58,8 @@
             "imageCaption": "Fidélité selon le nombre de portes à deux qubits"
         },
         "groups": {
-            "pro": "Projets professionnels et scolaires",
-            "perso": "Projets personnels"
+            "pro": "Projets scolaires",
+            "perso": "Projets quantiques"
         },
         "zappy": {
             "short": "Jeu en réseau où des équipes d'IA s'affrontent sur une carte torique. J'ai développé le client IA et la liaison réseau de l'interface graphique.",

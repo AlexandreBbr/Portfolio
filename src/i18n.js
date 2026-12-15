@@ -16,7 +16,12 @@ i18n
     supportedLngs: ["fr", "en"],
     nonExplicitSupportedLngs: true,
     load: "languageOnly",
-    fallbackLng: "fr",
+    fallbackLng: "en",
+    // Browser language is ignored on purpose: English unless the visitor picked French.
+    detection: {
+      order: ["localStorage"],
+      caches: ["localStorage"]
+    },
     interpolation: {
       escapeValue: false
     }
