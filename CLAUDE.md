@@ -37,6 +37,27 @@ labs/<slug>/
 - Une expérience n'importe jamais le code d'une autre. Le code partagé va dans `src/lab-kit/` seulement s'il sert à au moins deux expériences.
 - Catégories : `games`, `tools`, `art`, `quantum`, `ai`, `misc`. En ajouter une se décide avec l'utilisateur.
 - Statuts : `draft` (caché en prod), `live`, `archived`.
+- Nouvelle expérience : copier `labs/_template/`. Les dossiers qui commencent par `_` sont ignorés par le Lab.
+
+### Architecture mixte : dans ce dépôt ou dans un dépôt à part
+
+Par défaut, une expérience vit dans `labs/<slug>/` de ce dépôt. Elle part dans son propre dépôt si au moins un de ces points est vrai :
+
+- chaîne de build native lourde (Rust ou C++ compilés, build de plus de quelques minutes) ;
+- assets qui dépasseraient le budget de 5 Mo par expérience ;
+- gros projet qui mérite d'exister seul sur GitHub (vitrine pour les recruteurs) ;
+- besoin d'un backend ou d'un hébergement propre.
+
+**La décision se prend avec l'utilisateur au début de chaque projet** : Claude propose l'option et la raison, l'utilisateur tranche. Un projet peut migrer vers un dépôt à part plus tard s'il grossit.
+
+Projet dans un dépôt à part :
+
+- Dépôt public `AlexandreBbr/lab-<slug>`, avec son propre projet Vercel et, si besoin, un build par GitHub Actions (le `.wasm` n'est alors plus commité).
+- Son `CLAUDE.md` reprend les règles de ce fichier qui s'appliquent à une expérience (budgets, optimisation, langues, qualité, tokens, git, style).
+- Il reste une fiche dans ce dépôt : `labs/<slug>/` avec seulement `meta.js` (champ `external: { url: "/x/<slug>/", repo }`) et un `README.md` qui pointe vers le dépôt.
+- Il est servi sur le même domaine via une rewrite dans `vercel.json` : `/x/<slug>/:path*` vers son déploiement Vercel, placée avant la rewrite générale vers `index.html`.
+- La page `/lab/<slug>` l'affiche dans une iframe, avec la même barre de navigation et le même bouton retour. L'expérience lit la langue dans `?lang=en|fr` et fonctionne sous le chemin `/x/<slug>/`.
+- La prise en charge de `external` dans `src/lab/registry.js` et `LabExperiment.jsx` se code au premier projet externe.
 
 ## 3. Langages et technos
 
@@ -44,7 +65,7 @@ labs/<slug>/
 - Rust : WebAssembly via `wasm-pack`, sortie optimisée (`wasm-opt -Oz`).
 - C++ : WebAssembly via Emscripten (`-O3`, ou `-Oz` si la taille prime).
 - Python : Pyodide, chargé seulement à l'ouverture de l'expérience, jamais dans la coquille.
-- Vercel ne compile ni Rust ni C++ : le `.wasm` compilé est commité dans `labs/<slug>/wasm/` avec ses sources dans `native/`, et le README indique la commande pour le recompiler.
+- Dans ce dépôt, Vercel ne compile ni Rust ni C++ : le `.wasm` compilé est commité dans `labs/<slug>/wasm/` avec ses sources dans `native/`, et le README indique la commande pour le recompiler.
 - Toute nouvelle dépendance npm se justifie en une ligne dans le README de l'expérience. Préférer une petite lib ciblée à un framework.
 
 ## 4. Budgets (stockage et performance)
