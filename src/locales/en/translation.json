@@ -94,7 +94,8 @@
         "contact": "Contact",
         "about": "About",
         "skills": "Skills",
-        "experience": "Experience"
+        "experience": "Experience",
+        "lab": "Lab"
     },
     "footer": {
         "text": "All rights reserved."
@@ -157,5 +158,43 @@
                 "Coordinated a team of six using agile methods"
             ]
         }
+    },
+    "common": {
+        "loading": "Loading..."
+    },
+    "lab": {
+        "kicker": "Experiments",
+        "title": "The Lab",
+        "subtitle": "One-shot experiments, built for fun and to try ideas: games, tools, art, quantum computing and AI. Everything runs right in your browser.",
+        "filter": "Filter by category",
+        "empty": "The first experiments are on their way. Come back soon!",
+        "techs": "Technologies",
+        "back": "Back to the lab",
+        "source": "Source code",
+        "loading": "Loading the experiment...",
+        "error": "This experiment crashed. Try reloading the page.",
+        "showcase": "What it shows",
+        "categories": {
+            "all": "All",
+            "games": "Games",
+            "tools": "Tools",
+            "art": "Art",
+            "quantum": "Quantum",
+            "ai": "AI",
+            "misc": "Misc"
+        },
+        "teaser": {
+            "title": "The Lab",
+            "text": "Beyond the portfolio: games, tools, generative art and quantum experiments you can play with right in your browser.",
+            "cta": "Enter the lab",
+            "count_one": "{{count}} experiment to try",
+            "count_other": "{{count}} experiments to try"
+        }
+    },
+    "notFound": {
+        "title": "Page not found",
+        "text": "This page does not exist, or it has wandered off to another lab.",
+        "home": "Back to home",
+        "lab": "Visit the lab"
     }
 }

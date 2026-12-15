@@ -94,7 +94,8 @@
         "contact": "Contact",
         "about": "À propos",
         "skills": "Compétences",
-        "experience": "Expérience"
+        "experience": "Expérience",
+        "lab": "Lab"
     },
     "footer": {
         "text": "Tous droits réservés."
@@ -157,5 +158,43 @@
                 "Coordination d'une équipe de six personnes en méthode agile"
             ]
         }
+    },
+    "common": {
+        "loading": "Chargement..."
+    },
+    "lab": {
+        "kicker": "Expériences",
+        "title": "Le Lab",
+        "subtitle": "Des expériences \"one shot\", faites pour le plaisir et pour tester des idées : jeux, outils, art, informatique quantique et IA. Tout tourne directement dans ton navigateur.",
+        "filter": "Filtrer par catégorie",
+        "empty": "Les premières expériences arrivent. Reviens bientôt !",
+        "techs": "Technologies",
+        "back": "Retour au lab",
+        "source": "Code source",
+        "loading": "Chargement de l'expérience...",
+        "error": "Cette expérience a planté. Essaie de recharger la page.",
+        "showcase": "Ce que ça montre",
+        "categories": {
+            "all": "Tout",
+            "games": "Jeux",
+            "tools": "Outils",
+            "art": "Art",
+            "quantum": "Quantique",
+            "ai": "IA",
+            "misc": "Divers"
+        },
+        "teaser": {
+            "title": "Le Lab",
+            "text": "Au-delà du portfolio : des jeux, des outils, de l'art génératif et des expériences quantiques à tester directement dans ton navigateur.",
+            "cta": "Entrer dans le lab",
+            "count_one": "{{count}} expérience à tester",
+            "count_other": "{{count}} expériences à tester"
+        }
+    },
+    "notFound": {
+        "title": "Page introuvable",
+        "text": "Cette page n'existe pas, ou elle s'est échappée vers un autre labo.",
+        "home": "Retour à l'accueil",
+        "lab": "Visiter le lab"
     }
 }

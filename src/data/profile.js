@@ -1,5 +1,3 @@
-// Informations de profil réutilisées dans plusieurs sections.
-// Pour activer le bouton CV : déposer le fichier dans public/ puis indiquer son chemin, ex. "/cv.pdf".
 export const CV_URL = null;
 
 export const SECTIONS = ["hero", "about", "experience", "projects", "skills", "contact"];
@@ -11,7 +9,6 @@ export const LINKS = {
 
 export const EXPERIENCE = ["fullstack", "security", "servers", "management"];
 
-// Les libellés entre "skills.items.*" sont traduits, les autres sont des noms propres.
 export const SKILLS = [
   { key: "languages", items: ["C", "C++", "Rust", "Python", "JavaScript", "TypeScript", "PHP"] },
   {
@@ -50,7 +47,6 @@ export const SKILLS = [
   },
 ];
 
-// Pour ajouter une capture : déposer l'image dans public/projects/ et renseigner "image", ex. "/projects/raytracer.webp".
 export const PROJECTS = [
   {
     id: "pulsar",

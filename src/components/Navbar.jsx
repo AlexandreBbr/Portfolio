@@ -1,47 +1,64 @@
 import { useState } from "react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { Menu, X } from "lucide-react";
+import { FlaskConical, Menu, X } from "lucide-react";
 import { m, AnimatePresence } from "framer-motion";
 import LanguageSwitcher from "./LanguageSwitcher";
+import useActiveSection from "../hooks/useActiveSection";
 import { SECTIONS } from "../data/profile";
 
-export default function Navbar({ activeSection }) {
+export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const { t } = useTranslation();
+  const { pathname } = useLocation();
+  const navigate = useNavigate();
+  const onHome = pathname === "/";
+  const onLab = pathname.startsWith("/lab");
+  const activeSection = useActiveSection(onHome);
 
   const links = SECTIONS.map((id) => ({ id, label: t(`navbar.${id}`) }));
 
-  const scrollTo = (id) => {
-    document.getElementById(id)?.scrollIntoView();
+  const goToSection = (id) => {
     setIsOpen(false);
+    if (onHome) document.getElementById(id)?.scrollIntoView();
+    else navigate("/", { state: { section: id } });
   };
 
-  const linkClass = (id) =>
-    `hover:text-indigo-400 transition ${activeSection === id ? "text-indigo-400 font-semibold" : ""}`;
+  const linkClass = (active) =>
+    `hover:text-indigo-400 transition ${active ? "text-indigo-400 font-semibold" : ""}`;
+
+  const labLink = (extraClass = "") => (
+    <Link
+      to="/lab"
+      onClick={() => setIsOpen(false)}
+      className={`flex items-center gap-1.5 ${linkClass(onLab)} ${extraClass}`}
+      aria-current={onLab ? "page" : undefined}
+    >
+      <FlaskConical size={16} aria-hidden="true" />
+      {t("navbar.lab")}
+    </Link>
+  );
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 bg-gray-950/90 backdrop-blur-sm border-b border-gray-800">
-      <nav className="max-w-5xl mx-auto flex items-center justify-between p-4">
-        <button
-          onClick={() => scrollTo("hero")}
-          className="text-lg font-bold text-indigo-400"
-          aria-label={t("a11y.home")}
-        >
+      <nav className="max-w-6xl mx-auto flex items-center justify-between p-4">
+        <button onClick={() => goToSection("hero")} className="text-lg font-bold text-indigo-400" aria-label={t("a11y.home")}>
           Alexandre B.
         </button>
 
-        <ul className="hidden md:flex items-center gap-8 text-sm text-gray-300">
+        <ul className="hidden md:flex items-center gap-6 lg:gap-8 text-sm text-gray-300">
           {links.map(({ id, label }) => (
             <li key={id}>
               <button
-                onClick={() => scrollTo(id)}
-                className={linkClass(id)}
+                onClick={() => goToSection(id)}
+                className={linkClass(activeSection === id)}
                 aria-current={activeSection === id ? "true" : undefined}
               >
                 {label}
               </button>
             </li>
           ))}
+          <li>{labLink()}</li>
           <li>
             <LanguageSwitcher />
           </li>
@@ -72,14 +89,15 @@ export default function Navbar({ activeSection }) {
             {links.map(({ id, label }) => (
               <li key={id}>
                 <button
-                  onClick={() => scrollTo(id)}
-                  className={`w-full text-left ${linkClass(id)}`}
+                  onClick={() => goToSection(id)}
+                  className={`w-full text-left ${linkClass(activeSection === id)}`}
                   aria-current={activeSection === id ? "true" : undefined}
                 >
                   {label}
                 </button>
               </li>
             ))}
+            <li>{labLink("w-full")}</li>
             <li className="pt-4 border-t border-gray-800">
               <LanguageSwitcher />
             </li>
