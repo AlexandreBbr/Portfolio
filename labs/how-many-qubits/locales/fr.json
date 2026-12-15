@@ -1,0 +1,86 @@
+{
+    "detecting": "Inspection de ton matériel...",
+    "intro": "Simuler un ordinateur quantique sur un ordinateur classique coûte de la mémoire, et chaque qubit en plus la double. Voyons jusqu'où va ton matériel, et à quoi ça sert (à peine).",
+    "disclaimer": "Les estimations supposent un simulateur parfait qui utilise 75 % de ta mémoire. Les navigateurs cachent ou arrondissent certaines valeurs (la RAM est arrondie et plafonnée, le nom du GPU peut être masqué), alors ajuste les champs selon ton vrai matériel.",
+    "specs": {
+        "title": "Ta machine",
+        "threads": "Threads CPU",
+        "ramReported": "RAM vue par le navigateur",
+        "ramCapped": "{{value}} Go ou plus (les navigateurs plafonnent cette valeur)",
+        "gpu": "Carte graphique",
+        "unknown": "Masqué par ton navigateur",
+        "privacy": "Tout est détecté et calculé dans ton navigateur. Rien n'est envoyé nulle part.",
+        "ramInput": "Ta vraie RAM",
+        "vramInput": "Mémoire GPU (VRAM)",
+        "none": "Aucune",
+        "precision": "Précision",
+        "single": "Simple (complex64)",
+        "double": "Double (complex128)",
+        "method": "Méthode de simulation",
+        "stateVector": "Vecteur d'état",
+        "densityMatrix": "Matrice densité (avec bruit)"
+    },
+    "result": {
+        "kicker": "Ton PC peut simuler",
+        "qubits_one": "qubit",
+        "qubits_other": "qubits",
+        "vram_one": "et {{count}} qubit avec la seule mémoire GPU",
+        "vram_other": "et {{count}} qubits avec la seule mémoire GPU",
+        "staircase": "Mémoire nécessaire, qubit par qubit",
+        "nextQubit": "Un qubit de plus demanderait environ {{bytes}} de RAM. Tu en as {{ram}}."
+    },
+    "verdicts": [
+        {
+            "title": "Calculatrice quantique de poche",
+            "text": "De quoi simuler un pile ou face quantique avec classe. Les vrais processeurs quantiques ne tremblent pas, ton grille-pain peut-être."
+        },
+        {
+            "title": "Paillasse d'étudiant",
+            "text": "Tu peux faire tourner tous les algorithmes du cours : Deutsch-Jozsa, Bernstein-Vazirani, un mini Grover. Parfait pour les devoirs, inutile pour dominer le monde."
+        },
+        {
+            "title": "Machine respectable",
+            "text": "Le niveau d'un bon PC gamer. Tu peux simuler des circuits assez gros pour être lents, et assez petits pour ne rien prouver du tout."
+        },
+        {
+            "title": "Station de travail qui frime",
+            "text": "Chacun de ces qubits t'a coûté une barrette de RAM. Tu peux maintenant attendre des minutes un résultat qu'un vrai processeur rend en microsecondes."
+        },
+        {
+            "title": "Ambiance salle serveur",
+            "text": "On entre dans le territoire du datacenter. Ta facture d'électricité est désormais intriquée avec ta curiosité."
+        },
+        {
+            "title": "Supercalculateur, ou faute de frappe",
+            "text": "Soit tu diriges un laboratoire national, soit tu as ajouté quelques zéros dans le champ RAM. Dans les deux cas, IBM voudrait te parler."
+        }
+    ],
+    "facts": {
+        "title": "Et ça sert à quoi ?",
+        "labels": {
+            "grover": "Recherche de Grover",
+            "shor": "Algorithme de Shor",
+            "supercomputer": "Supercalculateurs",
+            "willow": "Google Willow",
+            "condor": "IBM Condor"
+        },
+        "grover": "Chercher parmi {{items}} entrées avec l'algorithme de Grover prend {{iterations}} itérations, chacune touchant toutes les amplitudes. Une simple boucle for a fini avant ton café.",
+        "shor": "Avec l'algorithme de Shor, ton PC pourrait factoriser des nombres jusqu'à {{bits}} bits, soit {{max}} au maximum. La calculatrice de ton téléphone fait ça instantanément. Casser RSA-2048 demande 4 099 qubits parfaits.",
+        "supercomputer": "Les plus grosses simulations sur supercalculateur atteignent environ {{reference}} qubits. Il te manque {{gap}} qubits, soit {{factor}} fois plus de mémoire.",
+        "beyondSupercomputer": "Tu prétends battre les simulations sur supercalculateur (environ {{reference}} qubits). Respect. Ou revérifie le champ RAM.",
+        "willow": "La puce Willow de Google a {{qubits}} qubits. La simuler exactement demanderait {{bytes}}, soit environ {{times}} fois toutes les données stockées par l'humanité.",
+        "condor": "IBM Condor a {{qubits}} qubits physiques. Son vecteur d'état contient un nombre d'amplitudes à {{digits}} chiffres, alors que l'univers observable compte environ 10⁸⁰ atomes."
+    },
+    "benchmark": {
+        "title": "Essaie pour de vrai",
+        "text": "Ton navigateur construit un vrai état quantique et applique une porte de Hadamard à chaque qubit, de 10 qubits jusqu'à {{max}} au maximum. Ça tourne dans un thread en arrière-plan, la page reste fluide. Chaque étape double la mémoire et le temps.",
+        "start": "Lancer le benchmark",
+        "again": "Relancer",
+        "stop": "Arrêter",
+        "running": "Simulation en cours... chaque nouveau qubit prend deux fois plus de temps.",
+        "oom": "Ton navigateur a refusé d'allouer plus de mémoire : c'est ta vraie limite dans cet onglet.",
+        "error": "Le benchmark a planté. Ton navigateur ne supporte peut-être pas les Web Workers en module.",
+        "result": "Ton navigateur a vraiment simulé {{qubits}} qubits : une couche de portes de Hadamard a pris {{ms}} ms. Un vrai processeur quantique applique une porte en environ {{gateNs}} nanosecondes.",
+        "incorrect": "L'état final semble faux, c'est louche. Un problème de précision ?"
+    }
+}
