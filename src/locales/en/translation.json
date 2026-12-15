@@ -13,7 +13,7 @@
         "kicker": "Alexandre B. · developer & software engineer",
         "titleStart": "I write software,",
         "titleHighlight": "and some fairly useless experiments.",
-        "subtitle": "I studied at Epitech. You'll find my school and quantum projects here, plus a lab where I try out whatever idea I have at the moment.",
+        "subtitle": "I studied at Epitech. Here are my school and quantum projects, plus a lab where I try out whatever idea I have at the moment.",
         "labBtn": "Go to the lab",
         "projectsBtn": "See the projects",
         "terminalCommand": "./run --random-idea",
@@ -117,8 +117,8 @@
                 "games": "Games, (finally) optimized.",
                 "tools": "Tools that may or may not be useful.",
                 "art": "Something to make beautiful things with.",
-                "quantum": "Qubits, lots of qubits (well, as many as your PC can handle).",
-                "ai": "AI, because you kind of have to these days.",
+                "quantum": "Qubits, lots of qubits (well, as many as the PC can handle).",
+                "ai": "AI, because there has to be a bit of it these days.",
                 "misc": "Everything that doesn't fit anywhere else."
             }
         }
