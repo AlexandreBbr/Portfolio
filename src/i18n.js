@@ -17,7 +17,7 @@ i18n
     nonExplicitSupportedLngs: true,
     load: "languageOnly",
     fallbackLng: "en",
-    // Anglais par défaut : seul un choix explicite du visiteur (mémorisé) affiche le français.
+    // Browser language is ignored on purpose: English unless the visitor picked French.
     detection: {
       order: ["localStorage"],
       caches: ["localStorage"]
