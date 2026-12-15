@@ -134,4 +134,6 @@ Chaque expérience est optimisée aux petits oignons, surtout les plus lourdes (
 ## 11. Style
 
 - Jamais de tiret cadratin ni demi-cadratin, nulle part : utiliser `-`.
-- Code et noms de fichiers en anglais, commentaires et textes en français (plus la traduction anglaise des textes).
+- Code et noms de fichiers en anglais.
+- Pas de commentaire dans le code, sauf s'il est vraiment nécessaire : expliquer un choix non évident, un contournement, une contrainte de performance ou une formule. Jamais de commentaire qui répète ce que le code dit déjà. Un commentaire nécessaire est court et en français.
+- Un nom clair vaut mieux qu'un commentaire : renommer plutôt que commenter.
