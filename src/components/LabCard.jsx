@@ -22,7 +22,7 @@ export default function LabCard({ lab }) {
             decoding="async"
             width="640"
             height="360"
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 motion-reduce:transition-none"
+            className="w-full h-full object-cover group-hover:brightness-110 transition-[filter] duration-300 motion-reduce:transition-none"
           />
         ) : (
           <Icon className="absolute inset-0 m-auto w-12 h-12 text-accent-300/60" aria-hidden="true" />
@@ -34,7 +34,7 @@ export default function LabCard({ lab }) {
         )}
       </div>
       <div className="flex flex-col gap-3 p-5 flex-1">
-        <span className="flex items-center gap-2 text-xs uppercase tracking-wider text-accent-200">
+        <span className="flex items-center gap-2 font-mono text-xs text-accent-200">
           <Icon size={14} aria-hidden="true" />
           {t(`lab.categories.${lab.category}`)}
         </span>

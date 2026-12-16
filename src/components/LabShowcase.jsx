@@ -10,7 +10,7 @@ export default function LabShowcase() {
 
   return (
     <SectionWrapper id="lab" className="py-20">
-      <SectionTitle index="01" kicker={t("navbar.lab")} subtitle={t("home.lab.subtitle")}>
+      <SectionTitle path="lab" subtitle={t("home.lab.subtitle")}>
         {t("home.lab.title")}
       </SectionTitle>
 
