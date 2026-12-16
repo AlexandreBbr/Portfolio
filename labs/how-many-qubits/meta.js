@@ -9,7 +9,7 @@ export default {
   },
   category: "tools",
   techs: ["React", "Web Workers", "WebGPU", "Quantum"],
-  thumbnail: null,
+  thumbnail: "/labs/how-many-qubits.webp",
   status: "live",
   date: "2026-12-15",
   source: "https://github.com/AlexandreBbr/Portfolio/tree/main/labs/how-many-qubits",
