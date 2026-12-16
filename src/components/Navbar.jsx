@@ -25,7 +25,7 @@ export default function Navbar() {
   };
 
   const linkClass = (active) =>
-    `hover:text-accent-300 transition ${active ? "text-accent-300 font-semibold" : ""}`;
+    `inline-flex items-center min-h-6 hover:text-accent-300 transition ${active ? "text-accent-300 font-semibold" : ""}`;
 
   const labLink = (extraClass = "") => (
     <Link

@@ -15,11 +15,11 @@ export default function SectionWrapper({ id, children, className = "" }) {
   );
 }
 
-export function SectionTitle({ index, kicker, children, subtitle }) {
+export function SectionTitle({ path, children, subtitle }) {
   return (
     <header className="mb-10 max-w-3xl">
       <p className="font-mono text-sm text-accent-300 mb-3">
-        {index} / {kicker}
+        ~/{path}
       </p>
       <h2 className="text-3xl md:text-4xl font-bold tracking-tight">{children}</h2>
       {subtitle && <p className="mt-4 text-gray-400 text-lg">{subtitle}</p>}

@@ -9,7 +9,7 @@ export default function About() {
 
   return (
     <SectionWrapper id="about" className="py-20">
-      <SectionTitle index="03" kicker={t("navbar.about")}>
+      <SectionTitle path="about">
         {t("about.title")}
       </SectionTitle>
       <div className="grid gap-10 lg:grid-cols-[1.3fr_1fr]">

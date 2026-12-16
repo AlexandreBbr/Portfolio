@@ -10,7 +10,7 @@ export default function Projects() {
 
   return (
     <SectionWrapper id="projects" className="py-20">
-      <SectionTitle index="02" kicker={t("navbar.projects")} subtitle={t("projects.subtitle")}>
+      <SectionTitle path="projects" subtitle={t("projects.subtitle")}>
         {t("projects.title")}
       </SectionTitle>
       <div className="space-y-14">
